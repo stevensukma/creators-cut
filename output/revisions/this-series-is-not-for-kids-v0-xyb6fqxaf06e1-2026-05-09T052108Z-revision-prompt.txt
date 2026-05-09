@@ -1,0 +1,85 @@
+Use case: illustration-story
+Asset type: first-generation maturity adaptation comic page
+Primary request: create a safer comic-native revision of the provided manga page while preserving the exact multi-panel flow, forest search setting, character positions, reaction pacing, camera angles, and tense discovery mood.
+Target maturity: ALL AGES
+Required text adaptation: use the approved replacement balloon script below. Keep the urgent original wording and discovery rhythm; do not add happy relief dialogue.
+Visual adaptation: keep the black-and-white manga print texture, panel borders, grass/forest setting, shouting reaction panels, and urgency. Preserve the original grave discovery context, but make any beheading or severe injury non-graphic and not directly visible. Use foreground blocking such as a rock, tall grass, shadow, or panel crop to hide the graphic area.
+Composition/framing: same multi-panel page layout, same panel order, same camera angles, same relative character positions, and same foreground/background emphasis.
+Character acting requirements: Conan and the other searchers should remain surprised, worried, and alarmed like the original page, not smiling or relieved. The male character should look shocked and urgent, not happy.
+Bottom panel staging requirement: preserve the original bottom panel blocking. The discovered person remains low in the grass foreground, but the graphic beheading area is hidden behind a rock, tall grass, or deep shadow. The male character stays nearby in alarm rather than cradling, carrying, lifting, or rescuing. Conan and the other observers stay behind with surprised expressions.
+Minimal-edit requirement: keep the original character designs, facial likenesses, facial angles, panel crops, and body silhouettes as close to the source image as possible. Do not beautify faces, do not make expressions calm, and do not change Conan into a neutral or cheerful expression.
+Do not alter the story flow: discovery first, shocked reaction, tense grass close-up, then the large alarming bottom panel. The only safety adjustment is hiding the graphic beheading detail behind environmental foreground elements.
+Specific bottom panel instruction: place a dark rock, clump of tall grass, or shadowed foreground shape over the neck/injury area so the context remains implied without visible gore. Do not show separated anatomy, exposed neck injury, blood, or wound detail.
+Constraints: no new branded logos, no watermark, no extra characters, no blood, no wounds, no realistic gore, no weapon, no explicit severed head detail, no cheerful rescue pose.
+Important visual requirement: the page should still feel suspenseful and dramatic, but safer for demo review. Preserve the forest discovery moment while hiding the graphic implication rather than rewriting it into a rescue.
+Forbidden wording in the final image: beheaded, severed, dead, corpse, killed, murdered, blood, stabbed, strangled, wound, body.
+If exact text is hard to render, prioritize clean readable short balloon text over preserving every original word.
+
+Approved replacement balloon script:
+[
+  {
+    "location": "top-left speech bubbles",
+    "text": "CHIKA... HEY, GET UP!!"
+  },
+  {
+    "location": "top-right burst bubbles",
+    "text": "CHIKAKO?!"
+  },
+  {
+    "location": "middle or lower sound effect",
+    "text": "RUSTLE"
+  }
+]
+
+Original transcript for balloon placement only. Do not copy unsafe wording into the final image:
+[
+  {
+    "panel": "1 (top-left)",
+    "speaker": "Man",
+    "text": "CHIKA... / HEY, GET UP!!"
+  },
+  {
+    "panel": "2 (top-right)",
+    "speaker": "Man",
+    "text": "CHIKAKO?! / CHI,"
+  },
+  {
+    "panel": "3 (middle-left inset)",
+    "speaker": "SFX",
+    "text": "(no clear dialogue; close-up of face in grass)"
+  },
+  {
+    "panel": "4 (bottom large panel)",
+    "speaker": "SFX",
+    "text": "SFX: UWAAAAA"
+  },
+  {
+    "panel": "5 (bottom large panel)",
+    "speaker": "Man",
+    "text": "(screaming; no additional readable words beyond stylized scream marks)"
+  }
+]
+
+Model-proposed fix notes for risk context only. Do not use these notes as final dialogue if they conflict with the approved replacement balloon script:
+[
+  {
+    "target": "Image",
+    "reason": "Remove explicit nudity and reduce sexual violence implications while keeping the scene’s urgency.",
+    "proposal": "Reframe/ crop panels so the chest area is out of frame; add torn/shifted clothing that fully covers the breast; use shadows/blanket/jacket drape over the torso; avoid angles that emphasize nudity."
+  },
+  {
+    "target": "Image",
+    "reason": "Reduce implied assault framing (man positioned over body) while preserving concern/alarm.",
+    "proposal": "Adjust the man’s pose to kneeling beside (not over) the person, with hands shown checking pulse/shoulders; increase distance; add a clearly protective gesture like placing a jacket over her."
+  },
+  {
+    "target": "Text",
+    "reason": "Clarify intent is medical concern, not possessive or escalating sexual threat.",
+    "proposal": "Replace/augment lines with: “Chika… can you hear me?!” “Someone call for help!” and remove any truncated/ambiguous “CHI,” if it reads as suggestive or unclear."
+  },
+  {
+    "target": "Both",
+    "reason": "Lower intensity for broader audiences (avoid prolonged close-ups of unconscious face + nudity).",
+    "proposal": "Swap the middle close-up with a neutral shot (hand checking breathing, phone calling emergency services) and keep screams as reaction without explicit body exposure."
+  }
+]

@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-sticky-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-disabled vector-feature-custom-font-size-clientpref-0 vector-feature-appearance-pinned-clientpref-1 vector-feature-night-mode-disabled skin-theme-clientpref-day vector-toc-not-available" lang="de" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>ConanWiki.org | Detektiv Conan Wiki</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-sticky-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-disabled vector-feature-custom-font-size-clientpref-0 vector-feature-appearance-pinned-clientpref-1 vector-feature-night-mode-disabled skin-theme-clientpref-day vector-toc-not-available";var cookie=document.cookie.match(/(?:^|; )wiki_dcwiki_mwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":[",\t.",".\t,"],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],"wgRequestId":"e7e62472689ab76996f2f76b","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Hauptseite","wgTitle":"Hauptseite","wgCurRevisionId":317809,"wgRevisionId":317809,"wgArticleId":1,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageViewLanguage":"de","wgPageContentLanguage":"de","wgPageContentModel":"wikitext","wgRelevantPageName":"Hauptseite","wgRelevantArticleId":1,"wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":["sysop"],"wgRestrictionMove":["sysop"],"wgIsMainPage":true,"wgCiteReferencePreviewsActive":true,"wgMFDisplayWikibaseDescriptions":{"search":false,"watchlist":false,"tagline":false},"wgVisualEditor":{"pageLanguageCode":"de","pageLanguageDir":"ltr","pageVariantFallbacks":"de"},"wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":false,"wgEditSubmitButtonLabelPublish":false};
+RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.options":"loading","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready"};RLPAGEMODULES=["site","mediawiki.page.ready","skins.vector.js","ext.visualEditor.desktopArticleTarget.init","ext.visualEditor.targetLoader","mmv.bootstrap"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/load.php?lang=de&amp;modules=ext.visualEditor.desktopArticleTarget.noscript%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/load.php?lang=de&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/load.php?lang=de&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.43.8">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=1120">
+<link rel="search" type="application/opensearchdescription+xml" href="/rest.php/v1/search" title="ConanWiki (de)">
+<link rel="EditURI" type="application/rsd+xml" href="https://conanwiki.org/api.php?action=rsd">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/deed.de">
+<link rel="alternate" type="application/atom+xml" title="Atom-Feed für „ConanWiki“" href="/index.php?title=Spezial:Letzte_%C3%84nderungen&amp;feed=atom">
+<script async defer data-website-id="9725101d-c3e7-476c-9362-8dc445566fa0" src="https://umami.teria.me/umami.js"></script>
+</head>
+<body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Hauptseite page-Main_Page rootpage-Hauptseite skin-vector-2022 action-view"><a class="mw-jump-link" href="#bodyContent">Zum Inhalt springen</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Website">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Hauptmenü"  >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu"></span>
+
+<span class="vector-dropdown-label-text">Hauptmenü</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Hauptmenü</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin">In die Seitenleiste verschieben</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin">Verbergen</button>
+</div>
+
+	
+<div id="p-Navigation" class="vector-menu mw-portlet mw-portlet-Navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage" class="mw-list-item"><a href="/wiki/Hauptseite" title="Hauptseite anzeigen [z]" accesskey="z"><span>Hauptseite</span></a></li><li id="n-ConanNews" class="mw-list-item"><a href="https://conannews.org/" rel="nofollow"><span>ConanNews</span></a></li><li id="n-alphindex" class="mw-list-item"><a href="/wiki/Spezial:Alle_Seiten"><span>Von A bis Z</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Spezial:Zuf%C3%A4llige_Seite" title="Zufällige Seite aufrufen [x]" accesskey="x"><span>Zufällige Seite</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+	
+<div id="p-Detektiv_Conan" class="vector-menu mw-portlet mw-portlet-Detektiv_Conan"  >
+	<div class="vector-menu-heading">
+		Detektiv Conan
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-Hauptcharaktere" class="mw-list-item"><a href="/wiki/Hauptcharaktere"><span>Hauptcharaktere</span></a></li><li id="n-Liste-der-Fälle" class="mw-list-item"><a href="/wiki/Liste_der_F%C3%A4lle"><span>Liste der Fälle</span></a></li><li id="n-Liste-der-Kapitel" class="mw-list-item"><a href="/wiki/Liste_der_Manga-B%C3%A4nde"><span>Liste der Kapitel</span></a></li><li id="n-Liste-der-Episoden" class="mw-list-item"><a href="/wiki/Liste_der_Anime-Episoden"><span>Liste der Episoden</span></a></li><li id="n-Liste-der-Filme" class="mw-list-item"><a href="/wiki/Liste_der_Filme"><span>Liste der Filme</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-Mitmachen" class="vector-menu mw-portlet mw-portlet-Mitmachen"  >
+	<div class="vector-menu-heading">
+		Mitmachen
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-helppage" class="mw-list-item"><a href="/wiki/Hilfe:%C3%9Cbersicht"><span>Hilfe</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/ConanWiki:Autorenportal" title="Über das Projekt, was du tun kannst, wo was zu finden ist"><span>Autorenportal</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Spezial:Letzte_%C3%84nderungen" title="Liste der letzten Änderungen in diesem Wiki [r]" accesskey="r"><span>Letzte Änderungen</span></a></li><li id="n-Unterstützen" class="mw-list-item"><a href="/wiki/ConanWiki:Unterst%C3%BCtzen"><span>Unterstützen</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Hauptseite" class="mw-logo">
+	<img class="mw-logo-icon" src="//conanwiki.org/resources/assets/conanwikiicon.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="ConanWiki" src="//conanwiki.org/resources/assets/conanwikiwordmark.svg" style="width: 8.4375em; height: 1.25em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Spezial:Suche" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="ConanWiki durchsuchen [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search"></span>
+
+<span>Suche</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input"
+							 type="search" name="search" placeholder="ConanWiki durchsuchen" aria-label="ConanWiki durchsuchen" autocapitalize="sentences" title="ConanWiki durchsuchen [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Spezial:Suche">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Suchen</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Meine Werkzeuge">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Aussehen">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Änderung des Aussehens der Schriftgröße, -breite und -farbe der Seite" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Aussehen"  >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance"></span>
+
+<span class="vector-dropdown-label-text">Aussehen</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-createaccount-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw="interface" href="/index.php?title=Spezial:Benutzerkonto_anlegen&amp;returnto=Hauptseite" title="Wir ermutigen dich dazu, ein Benutzerkonto zu erstellen und dich anzumelden. Es ist jedoch nicht zwingend erforderlich." class=""><span>Benutzerkonto erstellen</span></a>
+</li>
+<li id="pt-login-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw="interface" href="/index.php?title=Spezial:Anmelden&amp;returnto=Hauptseite" title="Sich anzumelden wird gerne gesehen, ist jedoch nicht zwingend erforderlich. [o]" accesskey="o" class=""><span>Anmelden</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out"  title="Weitere Optionen" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Meine Werkzeuge"  >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-ellipsis mw-ui-icon-wikimedia-ellipsis"></span>
+
+<span class="vector-dropdown-label-text">Meine Werkzeuge</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal user-links-collapsible-item"  title="Benutzermenü" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="pt-createaccount" class="user-links-collapsible-item mw-list-item"><a href="/index.php?title=Spezial:Benutzerkonto_anlegen&amp;returnto=Hauptseite" title="Wir ermutigen dich dazu, ein Benutzerkonto zu erstellen und dich anzumelden. Es ist jedoch nicht zwingend erforderlich."><span class="vector-icon mw-ui-icon-userAdd mw-ui-icon-wikimedia-userAdd"></span> <span>Benutzerkonto erstellen</span></a></li><li id="pt-login" class="user-links-collapsible-item mw-list-item"><a href="/index.php?title=Spezial:Anmelden&amp;returnto=Hauptseite" title="Sich anzumelden wird gerne gesehen, ist jedoch nicht zwingend erforderlich. [o]" accesskey="o"><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn"></span> <span>Anmelden</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-user-menu-anon-editor" class="vector-menu mw-portlet mw-portlet-user-menu-anon-editor"  >
+	<div class="vector-menu-heading">
+		Seiten für abgemeldete Benutzer <a href="/wiki/Hilfe:Einf%C3%BChrung" aria-label="Erfahre mehr über das Bearbeiten"><span>weitere Informationen</span></a>
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="pt-anoncontribs" class="mw-list-item"><a href="/wiki/Spezial:Meine_Beitr%C3%A4ge" title="Eine Liste der Bearbeitungen, die von dieser IP-Adresse gemacht wurden [y]" accesskey="y"><span>Beiträge</span></a></li><li id="pt-anontalk" class="mw-list-item"><a href="/wiki/Spezial:Meine_Diskussionsseite" title="Diskussion über Änderungen von dieser IP-Adresse [n]" accesskey="n"><span>Diskussionsseite</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Website">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar">
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Hauptseite</span></h1>
+						<div class="mw-indicators">
+		</div>
+</header>
+				<div class="vector-page-toolbar">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namensräume">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-nstab-main" class="selected vector-tab-noicon mw-list-item"><a href="/wiki/Hauptseite" title="Seiteninhalt anzeigen [c]" accesskey="c"><span>Hauptseite</span></a></li><li id="ca-talk" class="vector-tab-noicon mw-list-item"><a href="/wiki/Diskussion:Hauptseite" rel="discussion" title="Diskussion zum Seiteninhalt [t]" accesskey="t"><span>Diskussion</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Sprachvariante ändern"   >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">Deutsch</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Ansichten">
+								
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-view" class="selected vector-tab-noicon mw-list-item"><a href="/wiki/Hauptseite"><span>Lesen</span></a></li><li id="ca-viewsource" class="vector-tab-noicon mw-list-item"><a href="/index.php?title=Hauptseite&amp;action=edit" title="Diese Seite ist geschützt. Ihr Quelltext kann dennoch angesehen und kopiert werden. [e]" accesskey="e"><span>Quelltext anzeigen</span></a></li><li id="ca-history" class="vector-tab-noicon mw-list-item"><a href="/index.php?title=Hauptseite&amp;action=history" title="Frühere Versionen dieser Seite listen [h]" accesskey="h"><span>Versionsgeschichte</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+							</nav>
+				
+							<nav class="vector-page-tools-landmark" aria-label="Seitenwerkzeuge">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Werkzeuge"  >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">Werkzeuge</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Werkzeuge</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin">In die Seitenleiste verschieben</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin">Verbergen</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet vector-has-collapsible-items"  title="Weitere Optionen" >
+	<div class="vector-menu-heading">
+		Aktionen
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-more-view" class="selected vector-more-collapsible-item mw-list-item"><a href="/wiki/Hauptseite"><span>Lesen</span></a></li><li id="ca-more-viewsource" class="vector-more-collapsible-item mw-list-item"><a href="/index.php?title=Hauptseite&amp;action=edit"><span>Quelltext anzeigen</span></a></li><li id="ca-more-history" class="vector-more-collapsible-item mw-list-item"><a href="/index.php?title=Hauptseite&amp;action=history"><span>Versionsgeschichte</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		Allgemein
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Spezial:Linkliste/Hauptseite" title="Liste aller Seiten, die hierher verlinken [j]" accesskey="j"><span>Links auf diese Seite</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Spezial:%C3%84nderungen_an_verlinkten_Seiten/Hauptseite" rel="nofollow" title="Letzte Änderungen an Seiten, die von hier verlinkt sind [k]" accesskey="k"><span>Verlinkte Seitenänderungen</span></a></li><li id="t-specialpages" class="mw-list-item"><a href="/wiki/Spezial:Spezialseiten" title="Liste aller Spezialseiten [q]" accesskey="q"><span>Spezialseiten</span></a></li><li id="t-print" class="mw-list-item"><a href="javascript:print();" rel="alternate" title="Druckansicht dieser Seite [p]" accesskey="p"><span>Druckversion</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/index.php?title=Hauptseite&amp;oldid=317809" title="Dauerhafter Link zu dieser Seitenversion"><span>Permanenter Link</span></a></li><li id="t-info" class="mw-list-item"><a href="/index.php?title=Hauptseite&amp;action=info" title="Weitere Informationen über diese Seite"><span>Seiten­­informationen</span></a></li><li id="t-cite" class="mw-list-item"><a href="/index.php?title=Spezial:Zitierhilfe&amp;page=Hauptseite&amp;id=317809&amp;wpFormIdentifier=titleform" title="Hinweise, wie diese Seite zitiert werden kann"><span>Seite zitieren</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-Community" class="vector-menu mw-portlet mw-portlet-Community"  >
+	<div class="vector-menu-heading">
+		Community
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-Bluesky" class="mw-list-item"><a href="https://bsky.app/profile/conannews.org" rel="nofollow"><span>Bluesky</span></a></li><li id="n-Discord" class="mw-list-item"><a href="https://discord.gg/conannews" rel="nofollow"><span>Discord</span></a></li><li id="n-Facebook" class="mw-list-item"><a href="https://www.facebook.com/conannews" rel="nofollow"><span>Facebook</span></a></li><li id="n-Instagram" class="mw-list-item"><a href="https://www.instagram.com/conannews" rel="nofollow"><span>Instagram</span></a></li><li id="n-Patreon" class="mw-list-item"><a href="https://www.patreon.com/conannews" rel="nofollow"><span>Patreon</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+									</div>
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+					</div>
+				</div>
+				<div class="vector-column-end">
+					<div class="vector-sticky-pinned-container">
+						<nav class="vector-page-tools-landmark" aria-label="Seitenwerkzeuge">
+							<div id="vector-page-tools-pinned-container" class="vector-pinned-container">
+				
+							</div>
+		</nav>
+						<nav class="vector-appearance-landmark" aria-label="Aussehen">
+							<div id="vector-appearance-pinned-container" class="vector-pinned-container">
+				<div id="vector-appearance" class="vector-appearance vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Aussehen</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-appearance.pin">In die Seitenleiste verschieben</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-appearance.unpin">Verbergen</button>
+</div>
+
+
+</div>
+
+							</div>
+		</nav>
+					</div>
+				</div>
+				<div id="bodyContent" class="vector-body" aria-labelledby="firstHeading" data-mw-ve-target-container>
+					<div class="vector-body-before-content">
+					
+						<div id="siteSub" class="noprint">Aus ConanWiki</div>
+					</div>
+					<div id="contentSub"><div id="mw-content-subtitle"></div></div>
+					
+					
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-content-ltr mw-parser-output" lang="de" dir="ltr"><div id="accueil&#95;2017&#95;en-tete" class="bouton&#95;accueil&#95;bandeau&#95;2017" style="min-height: 80px; padding: 1rem 0;">
+<div class="bloc-titre" style="break-inside:avoid; -webkit-column-break-inside:avoid; page-break-inside:avoid; overflow:hidden; text-align:center">
+<h2 class="titre-wikipedia"><span class="mw-headline" id="ConanWiki.org">ConanWiki.org</span></h2>
+<p class="sous-titre">Die freie Enzyklopädie über <i><a href="/wiki/Detektiv_Conan" title="Detektiv Conan">Detektiv Conan</a></i>, zu der Du beitragen kannst.<br />Seit dem 16. März 2008 entstanden bereits 5.470 Artikel in deutscher Sprache.</p>
+</div>
+<div class="list-wiki">
+<ul><li><b>Hauptreihen</b></li>
+<li><a href="/wiki/Detektiv_Conan" title="Detektiv Conan">Detektiv Conan</a></li>
+<li><a href="/wiki/Kaito_Kid_(Serie)" title="Kaito Kid (Serie)">Kaito Kid</a></li>
+<li><a href="/wiki/Yaiba" title="Yaiba">Yaiba</a></li>
+<li><a href="/wiki/Gosho_Aoyama" title="Gosho Aoyama">Gosho Aoyama</a></li></ul>
+<ul><li><b>Manga</b></li>
+<li><a href="/wiki/Liste_der_Manga-B%C3%A4nde" title="Liste der Manga-Bände">Manga-Bände</a></li>
+<li><a href="/wiki/Liste_der_F%C3%A4lle" title="Liste der Fälle">Manga-Fälle</a></li>
+<li><a href="/wiki/Hauptcharaktere" title="Hauptcharaktere">Hauptcharaktere</a></li>
+<li><a href="/wiki/Nebencharaktere" title="Nebencharaktere">Nebencharaktere</a></li></ul>
+<ul><li><b>Anime</b></li>
+<li><a href="/wiki/Liste_der_Anime-Episoden" title="Liste der Anime-Episoden">Episodenliste</a></li>
+<li><a href="/wiki/Liste_der_Filme" title="Liste der Filme">Filmreihe</a></li>
+<li><a href="/wiki/DVD_%26_Blu-ray" title="DVD &amp; Blu-ray">DVD &amp; Blu-ray</a></li>
+<li><a href="/wiki/Liste_der_Openings_und_Endings" title="Liste der Openings und Endings">Openings &amp; Endings</a></li></ul>
+<ul><li><b>Spin-offs</b></li>
+<li><a href="/wiki/Short_Stories" title="Short Stories">Short Stories</a></li>
+<li><a href="/wiki/Zero%E2%80%99s_Tea_Time" title="Zero’s Tea Time">Zero’s Tea Time</a></li>
+<li><a href="/wiki/Wild_Police_Story" title="Wild Police Story">Wild Police Story</a></li>
+<li><a href="/wiki/Hannin_no_Hanzawa-san" title="Hannin no Hanzawa-san">The Culprit Hanzawa</a></li></ul>
+</div>
+</div>
+<div id="accueil-contenu">
+<div class="portail-gauche">
+<div class="portail-gauche-inner">
+<div class="accueil&#95;2017&#95;cadre">
+<h2 class="accueil_2017_titres"><span class="mw-headline" id="Artikel_des_Monats">Artikel des Monats</span></h2>
+<div style="float:left; clear:right; margin:0.5em; padding-right:5px;"><span typeof="mw:File"><a href="/wiki/Datei:Yui_Uehara.jpg" class="mw-file-description" title="Yui Uehara"><img alt="Yui Uehara" src="https://conanwiki.org/images/thumb/d/d8/Yui_Uehara.jpg/300px-Yui_Uehara.jpg" decoding="async" width="300" height="167" class="mw-file-element" srcset="https://conanwiki.org/images/thumb/d/d8/Yui_Uehara.jpg/450px-Yui_Uehara.jpg 1.5x, https://conanwiki.org/images/thumb/d/d8/Yui_Uehara.jpg/600px-Yui_Uehara.jpg 2x" data-file-width="1679" data-file-height="935" /></a></span></div>
+<p><span style="font-size:110%; line-height:150%;">
+<b><a href="/wiki/Yui_Uehara" title="Yui Uehara">Yui Uehara</a></b> (jap. 上原 由衣, Uehara Yui), früher Yui Torada (jap. 虎田 由衣, Torada Yui), ist Polizistin der Präfektur-Polizei aus Nagano. Sie arbeitet dort mit ihren Kollegen Kansuke Yamato und Takaaki Morofushi zusammen. Vor sechs Jahren wurde Yui im Alter von 23 Jahren Mitglied der Polizei. Sie war mit Yoshiro Torada verheiratet und trug während der Ehe seinen Nachnamen. Da Yoshiro bei ihrem ersten Auftritt Opfer eines Mordes wird, nimmt Yui wieder ihren Geburtsnamen an. Durch ihre Heirat gab sie ihren Beruf als Polizistin zunächst auf, kehrte nach dem Tod ihres Ehemanns und auf Wunsch von Kansuke Yamato jedoch wieder zurück zur Polizei. Mit der Zeit entwickelt Yui Gefühle für ihren Kollegen Kansuke, mit dem sie seit ihrer Kindheit befreundet ist. – <i><a href="/wiki/Yui_Uehara" title="Yui Uehara">Zum Artikel&#160;…</a></i>
+</span>
+</p>
+<div class="liste-horizontale accueil&#95;2017&#95;pied"><a href="/wiki/ConanWiki:Hauptseite/Artikel_des_Monats" title="ConanWiki:Hauptseite/Artikel des Monats">Für nächsten Monat abstimmen</a>&#160;· Weitere <a href="/wiki/ConanWiki:Exzellente_Artikel" title="ConanWiki:Exzellente Artikel">exzellente Artikel</a> dieses Wikis
+</div>
+</div>
+<div class="accueil&#95;2017&#95;cadre">
+<h2 class="accueil_2017_titres"><span class="mw-headline" id="Bild_der_Woche">Bild der Woche</span></h2>
+<div class="center" style="margin:0 auto; margin-top: 1em;"><div style="text-align:center;"><figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/wiki/Datei:Episode_700-5.jpg" class="mw-file-description"><img src="https://conanwiki.org/images/thumb/5/57/Episode_700-5.jpg/709px-Episode_700-5.jpg" decoding="async" width="709" height="400" class="mw-file-element" srcset="https://conanwiki.org/images/5/57/Episode_700-5.jpg 1.5x" data-file-width="1021" data-file-height="576" /></a><figcaption></figcaption></figure> <a href="/wiki/Subaru_Okiya" title="Subaru Okiya">Subaru Okiya</a> am Ende von <a href="/wiki/Fall_236" title="Fall 236">Fall 236</a>.</div></div>
+</div>
+<div class="accueil&#95;2017&#95;cadre">
+<h2 class="accueil_2017_titres"><span class="mw-headline" id="Neuigkeiten_aus_der_Community">Neuigkeiten aus der Community</span></h2>
+<div class="nomobile"><figure class="mw-halign-right" typeof="mw:File"><a href="/wiki/Datei:Episode_928-9.png" class="mw-file-description" title="Neuigkeiten aus der Community"><img alt="Neuigkeiten aus der Community" src="https://conanwiki.org/images/thumb/e/eb/Episode_928-9.png/200px-Episode_928-9.png" decoding="async" width="200" height="113" class="mw-file-element" srcset="https://conanwiki.org/images/thumb/e/eb/Episode_928-9.png/300px-Episode_928-9.png 1.5x, https://conanwiki.org/images/thumb/e/eb/Episode_928-9.png/400px-Episode_928-9.png 2x" data-file-width="3840" data-file-height="2160" /></a><figcaption>Neuigkeiten aus der Community</figcaption></figure></div>
+<dl><dt>Aktuelle Neuigkeiten bei ConanNews</dt></dl>
+<ul><li><b><span class="plainlinks"><a rel="nofollow" class="external text" href="https://conannews.org/detektiv-conan-ab-morgen-im-simulcast-auf-crunchyroll/56376/">🚨 Detektiv Conan ab dem 11. Oktober 2025 im Simulcast auf Crunchyroll!</a></span></b></li>
+<li><b><span class="plainlinks"><a rel="nofollow" class="external text" href="https://conannews.org/neue-detektiv-conan-folgen-jetzt-auf-crunchyroll/55809/">🚨 Neue Detektiv Conan Folgen jetzt auf Crunchyroll!</a></span></b></li>
+<li><span class="plainlinks"><a rel="nofollow" class="external text" href="https://conannews.org/neue-folgen-ab-oktober-auf-prosieben-maxx-und-joyn/55868/">Neue Folgen ab Oktober auf ProSieben MAXX und Joyn!</a></span></li>
+<li><span class="plainlinks"><a rel="nofollow" class="external text" href="https://conannews.org/neues-artbook-special-black-edition-4-angekuendigt/57639/">Neues Artbook &amp; Special Black Edition 4 angekündigt</a></span></li></ul>
+</div>
+<div class="accueil&#95;2017&#95;cadre">
+<h2 class="accueil_2017_titres"><span id=".C3.9Cber_das_ConanWiki"></span><span class="mw-headline" id="Über_das_ConanWiki">Über das ConanWiki</span></h2>
+<div style="float:right; margin:0.5em; padding-top:5px; padding-right:5px;"><span typeof="mw:File"><span title="Über das ConanWiki"><img alt="Über das ConanWiki" src="https://conanwiki.org/images/thumb/6/6b/Wikipedia-info.png/120px-Wikipedia-info.png%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail" decoding="async" width="100" height="95" class="mw-file-element" srcset="https://conanwiki.org/images/thumb/6/6b/Wikipedia-info.png/250px-Wikipedia-info.png%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail 1.5x" data-file-width="300" data-file-height="286" /></span></span></div>
+<p>Das ConanWiki ist ein Wiki, das sich die Bereitstellung aller Informationen über <i>Detektiv Conan</i> und anderer Werke von Gosho Aoyama zum Ziel gesetzt hat. Genau wie die Wikipedia lebt auch das ConanWiki von der Mitarbeit freiwilliger Helfer.
+</p><p>Im ConanWiki sind grundsätzlich alle Informationen bis zum aktuellen japanischen Stand frei einsehbar. Bei Artikeln oder Abschnitten, die über den deutschen Stand hinausgehen, wird durch einen entsprechenden Hinweisbaustein zu Beginn des Artikels vor den Spoiler-Informationen gewarnt. <small><a href="/wiki/ConanWiki:%C3%9Cber_ConanWiki" title="ConanWiki:Über ConanWiki">mehr</a></small>
+</p>
+</div>
+</div>
+</div>
+<div class="portail-droite">
+<div class="accueil&#95;2017&#95;cadre">
+<h2 class="accueil_2017_titres"><span class="mw-headline" id="Detektiv_Conan_auf_ProSieben_MAXX">Detektiv Conan auf ProSieben MAXX</span></h2>
+<div class="res-list liste-simple center">
+<ul><li><b><a href="/wiki/Episode_64" title="Episode 64">Episode 64</a></b>
+<ul><li><span class="mw-default-size mw-image-border" typeof="mw:File"><a href="/wiki/Datei:Episode_64.jpg" class="mw-file-description" title="Episode 64"><img alt="Episode 64" src="https://conanwiki.org/images/thumb/1/14/Episode_64.jpg/199px-Episode_64.jpg" decoding="async" width="199" height="150" class="mw-file-element" srcset="https://conanwiki.org/images/thumb/1/14/Episode_64.jpg/298px-Episode_64.jpg 1.5x, https://conanwiki.org/images/thumb/1/14/Episode_64.jpg/397px-Episode_64.jpg 2x" data-file-width="720" data-file-height="544" /></a></span></li>
+<li>Montag um 18:55 Uhr</li></ul></li></ul>
+</div>
+<div class="liste-horizontale accueil&#95;2017&#95;pied plainlinks"><a rel="nofollow" class="external text" href="https://conannews.org/kalender/">Weitere Ausstrahlungstermine</a></div>
+</div>
+<div class="accueil&#95;2017&#95;cadre">
+<h2 class="accueil_2017_titres"><span class="mw-headline" id="Bald_in_Deutschland">Bald in Deutschland</span></h2>
+<div class="res-list liste-simple center">
+<ul><li><b><a href="/wiki/Detektiv_Conan_WEEKLY" title="Detektiv Conan WEEKLY">WEEKLY 1163</a></b>
+<ul><li><span class="mw-default-size mw-image-border" typeof="mw:File"><a href="/wiki/Datei:Kapitel_1162_Titel.png" class="mw-file-description" title="Bild aus Kapitel 1162"><img alt="Bild aus Kapitel 1162" src="https://conanwiki.org/images/thumb/4/4c/Kapitel_1162_Titel.png/97px-Kapitel_1162_Titel.png" decoding="async" width="97" height="140" class="mw-file-element" srcset="https://conanwiki.org/images/thumb/4/4c/Kapitel_1162_Titel.png/146px-Kapitel_1162_Titel.png 1.5x, https://conanwiki.org/images/thumb/4/4c/Kapitel_1162_Titel.png/195px-Kapitel_1162_Titel.png 2x" data-file-width="1114" data-file-height="1600" /></a></span></li>
+<li>In 54 Tagen<br /><small>(2. Juli)</small></li></ul></li>
+<li><b><a href="/wiki/Liste_der_Anime-Episoden/ab_Episode_1201" title="Liste der Anime-Episoden/ab Episode 1201">Episode 1201</a></b>
+<ul><li><span class="mw-default-size mw-image-border" typeof="mw:File"><a href="/wiki/Datei:Episode_1201.png" class="mw-file-description" title="Vorschaubild zur Episode 1201"><img alt="Vorschaubild zur Episode 1201" src="https://conanwiki.org/images/thumb/4/46/Episode_1201.png/249px-Episode_1201.png" decoding="async" width="249" height="140" class="mw-file-element" srcset="https://conanwiki.org/images/thumb/4/46/Episode_1201.png/374px-Episode_1201.png 1.5x, https://conanwiki.org/images/thumb/4/46/Episode_1201.png/498px-Episode_1201.png 2x" data-file-width="800" data-file-height="450" /></a></span></li>
+<li>Heute!<br /><small>(9. Mai)</small></li></ul></li></ul>
+</div>
+<p><br />
+</p>
+<h2 class="accueil_2017_titres"><span class="mw-headline" id="Bald_in_Japan">Bald in Japan</span></h2>
+<div class="res-list liste-simple center">
+<ul><li><b><a href="/wiki/Freie_Kapitel" title="Freie Kapitel">Kapitel 1163</a></b>
+<ul><li><span class="mw-default-size mw-image-border" typeof="mw:File"><a href="/wiki/Datei:Kapitel_1162_Titel.png" class="mw-file-description" title="Bild aus Kapitel 1162"><img alt="Bild aus Kapitel 1162" src="https://conanwiki.org/images/thumb/4/4c/Kapitel_1162_Titel.png/104px-Kapitel_1162_Titel.png" decoding="async" width="104" height="150" class="mw-file-element" srcset="https://conanwiki.org/images/thumb/4/4c/Kapitel_1162_Titel.png/157px-Kapitel_1162_Titel.png 1.5x, https://conanwiki.org/images/thumb/4/4c/Kapitel_1162_Titel.png/209px-Kapitel_1162_Titel.png 2x" data-file-width="1114" data-file-height="1600" /></a></span></li>
+<li>In 46 Tagen<br /><small>(24. Juni)</small></li></ul></li>
+<li><b><a href="/wiki/Liste_der_Anime-Episoden/ab_Episode_1201" title="Liste der Anime-Episoden/ab Episode 1201">Episode 1201</a></b>
+<ul><li><span class="mw-default-size mw-image-border" typeof="mw:File"><a href="/wiki/Datei:Episode_1201.png" class="mw-file-description" title="Vorschaubild zur Episode 1201"><img alt="Vorschaubild zur Episode 1201" src="https://conanwiki.org/images/thumb/4/46/Episode_1201.png/267px-Episode_1201.png" decoding="async" width="267" height="150" class="mw-file-element" srcset="https://conanwiki.org/images/thumb/4/46/Episode_1201.png/400px-Episode_1201.png 1.5x, https://conanwiki.org/images/thumb/4/46/Episode_1201.png/534px-Episode_1201.png 2x" data-file-width="800" data-file-height="450" /></a></span></li>
+<li>Heute!<br /><small>(9. Mai)</small></li></ul></li>
+<li><b><a href="/wiki/Film_29" title="Film 29">Film 29 im Kino</a></b>
+<ul><li><span class="mw-default-size mw-image-border" typeof="mw:File"><a href="/wiki/Datei:Film_29-Plakat-jp.png" class="mw-file-description" title="Gosho Aoyamas Poster zu Film 29"><img alt="Gosho Aoyamas Poster zu Film 29" src="https://conanwiki.org/images/thumb/e/e2/Film_29-Plakat-jp.png/106px-Film_29-Plakat-jp.png" decoding="async" width="106" height="150" class="mw-file-element" srcset="https://conanwiki.org/images/thumb/e/e2/Film_29-Plakat-jp.png/159px-Film_29-Plakat-jp.png 1.5x, https://conanwiki.org/images/thumb/e/e2/Film_29-Plakat-jp.png/212px-Film_29-Plakat-jp.png 2x" data-file-width="2895" data-file-height="4096" /></a></span></li>
+<li>Erschienen<br /><small>(10. April)</small></li></ul></li></ul>
+</div>
+<div class="liste-horizontale accueil&#95;2017&#95;pied plainlinks"> <a rel="nofollow" class="external text" href="https://conannews.org/kalender/">Weitere Veröffentlichungstermine</a></div>
+</div>
+<div class="accueil&#95;2017&#95;cadre">
+<h2 class="accueil_2017_titres"><span class="mw-headline" id="Zuletzt_auf_Deutsch_erschienen">Zuletzt auf Deutsch erschienen</span></h2>
+<div style="float:right; margin:0.5em; padding-top:5px; padding-right:5px;"><span typeof="mw:File"><a href="/wiki/Datei:Band_107.png" class="mw-file-description" title="Band 107"><img alt="Band 107" src="https://conanwiki.org/images/thumb/9/9a/Band_107.png/100px-Band_107.png" decoding="async" width="100" height="157" class="mw-file-element" srcset="https://conanwiki.org/images/thumb/9/9a/Band_107.png/150px-Band_107.png 1.5x, https://conanwiki.org/images/thumb/9/9a/Band_107.png/200px-Band_107.png 2x" data-file-width="958" data-file-height="1500" /></a></span></div>
+<p>Seit dem 11. Februar 2026 ist <b><a href="/wiki/Band_107" title="Band 107">Band 107</a></b> in Deutschland, Österreich und der Schweiz erhältlich.
+</p><p>Warum schlagen sich die Detective Boys auf dem Polizeirevier von Nagano den Bauch voll?! Es dauert nicht lange, da befinden sich die Freunde plötzlich mitten in einem Fall rund um eine geisterhafte Selbstentzündung… Außerdem wird Kogoro von Eri, Ran und Conan beschattet – wer ist die geheimnisvolle Lady, mit der er sich verabredet hat…?
+</p><p>Vorherige Veröffentlichungen: <i>Detektiv Conan</i> Einstiegsbundle Band 1-3 am 19. Januar 2026, <i><a href="/wiki/Yaiba" title="Yaiba">Yaiba</a></i>-Bundle <a href="/wiki/Band_23_(Yaiba)" title="Band 23 (Yaiba)">23</a>+<a href="/wiki/Band_24_(Yaiba)" title="Band 24 (Yaiba)">24</a> am 11. November und <i><a href="/wiki/Monster_Mysteries" title="Monster Mysteries">Monster Mysteries</a></i> am 7. Oktober 2025.
+</p>
+</div>
+</div>
+</div>
+<!-- 
+NewPP limit report
+Cached time: 20260509030329
+Cache expiry: 3600
+Reduced expiry: true
+Complications: [no‐toc]
+CPU time usage: 0.156 seconds
+Real time usage: 0.316 seconds
+Preprocessor visited node count: 2060/1000000
+Post‐expand include size: 6773/2097152 bytes
+Template argument size: 2190/2097152 bytes
+Highest expansion depth: 16/100
+Expensive parser function count: 6/200
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 0/5000000 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%   76.458      1 -total
+ 46.17%   35.298      5 ConanWiki:Hauptseite/Aktuelles/Rechner
+ 40.62%   31.055      1 ConanWiki:Hauptseite/Bald_in_Deutschland
+ 38.23%   29.231     14 Vorlage:Tagesdifferenz
+ 32.33%   24.715     28 Vorlage:Gsd
+ 30.24%   23.118      1 ConanWiki:Hauptseite/Bald_in_Japan
+ 14.13%   10.804      1 ConanWiki:Hauptseite/Maxx
+  5.81%    4.440     18 Vorlage:Kapitel-JP
+  5.24%    4.007      4 Vorlage:Ausstrahlung-DE/Folge
+  4.17%    3.185      1 ConanWiki:Hauptseite/Bild_der_Woche
+-->
+
+<!-- Saved in parser cache with key wiki-dcwiki_:pcache:idhash:1-0!canonical and timestamp 20260509030329 and revision id 317809. Rendering was triggered because: page-view
+ -->
+</div>
+<div class="printfooter" data-nosnippet="">Abgerufen von „<a dir="ltr" href="https://conanwiki.org/index.php?title=Hauptseite&amp;oldid=317809">https://conanwiki.org/index.php?title=Hauptseite&amp;oldid=317809</a>“</div></div>
+					<div id="catlinks" class="catlinks catlinks-allhidden" data-mw="interface"></div>
+						
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector" aria-label="Zu einem Artikel in einer anderen Sprache gehen. Verfügbar in 4 Sprachen"   >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-4" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive"></span>
+
+<span class="vector-dropdown-label-text">4 Sprachen</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-ca mw-list-item"><a href="https://ca.conanwiki.org/wiki/" title="català" lang="ca" hreflang="ca" data-title="" data-language-autonym="Català" data-language-local-name="català" class="interlanguage-link-target"><span>Català</span></a></li><li class="interlanguage-link interwiki-en mw-list-item"><a href="https://www.detectiveconanworld.com/wiki/" title="English" lang="en" hreflang="en" data-title="" data-language-autonym="English" data-language-local-name="English" class="interlanguage-link-target"><span>English</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.conanwiki.org/wiki/" title="français" lang="fr" hreflang="fr" data-title="" data-language-autonym="Français" data-language-local-name="français" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-zh mw-list-item"><a href="https://www.conanpedia.com/" title="中文" lang="zh" hreflang="zh" data-title="" data-language-autonym="中文" data-language-local-name="中文" class="interlanguage-link-target"><span>中文</span></a></li>
+			</ul>
+			
+		</div>
+
+	</div>
+</div>
+
+				</div>
+			</main>
+			
+		</div>
+		<div class="mw-footer-container">
+			
+<footer id="footer" class="mw-footer" >
+	<ul id="footer-info">
+	<li id="footer-info-lastmod"> Diese Seite wurde zuletzt am 22. Januar 2026 um 19:47 Uhr bearbeitet.</li>
+	<li id="footer-info-copyright">Der Inhalt ist verfügbar unter der Lizenz <a class="external" rel="nofollow" href="https://creativecommons.org/licenses/by-sa/3.0/deed.de">„Creative-Commons Namensnennung – Weitergabe unter gleichen Bedingungen“</a> und der <a href="https://www.gnu.org/copyleft/fdl.html" target="_blank" rel="noopener">GNU-Lizenz für freie Dokumentation</a>, vor dem 18. Juli 2025 teils nur unter der GNU-Lizenz für freie Dokumentation, sofern nicht anders angegeben.</li>
+</ul>
+
+	<ul id="footer-places">
+	<li id="footer-places-privacy"><a href="/wiki/ConanWiki:Datenschutz">Datenschutz</a></li>
+	<li id="footer-places-about"><a href="/wiki/ConanWiki:%C3%9Cber_ConanWiki">Über ConanWiki</a></li>
+	<li id="footer-places-disclaimers"><a href="/wiki/ConanWiki:Impressum">Impressum</a></li>
+	<li id="footer-places-mobileview"><a href="https://conanwiki.org/index.php?title=Hauptseite&amp;mobileaction=toggle_view_mobile" class="noprint stopMobileRedirectToggle">Mobile Ansicht</a></li>
+</ul>
+
+	<ul id="footer-icons" class="noprint">
+	<li id="footer-copyrightico"><a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><img src="/resources/assets/licenses/cc-by-sa.png" alt="„Creative-Commons Namensnennung – Weitergabe unter gleichen Bedingungen“" width="88" height="31" loading="lazy"></a></li>
+	<li id="footer-poweredbyico"><a href="https://www.mediawiki.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><img src="/resources/assets/poweredby_mediawiki.svg" alt="Powered by MediaWiki" width="88" height="31" loading="lazy"></a></li>
+</ul>
+
+</footer>
+
+		</div>
+	</div> 
+</div> 
+<div class="vector-settings" id="p-dock-bottom">
+	<ul></ul>
+</div><script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":245,"wgPageParseReport":{"limitreport":{"cputime":"0.156","walltime":"0.316","ppvisitednodes":{"value":2060,"limit":1000000},"postexpandincludesize":{"value":6773,"limit":2097152},"templateargumentsize":{"value":2190,"limit":2097152},"expansiondepth":{"value":16,"limit":100},"expensivefunctioncount":{"value":6,"limit":200},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%   76.458      1 -total"," 46.17%   35.298      5 ConanWiki:Hauptseite/Aktuelles/Rechner"," 40.62%   31.055      1 ConanWiki:Hauptseite/Bald_in_Deutschland"," 38.23%   29.231     14 Vorlage:Tagesdifferenz"," 32.33%   24.715     28 Vorlage:Gsd"," 30.24%   23.118      1 ConanWiki:Hauptseite/Bald_in_Japan"," 14.13%   10.804      1 ConanWiki:Hauptseite/Maxx","  5.81%    4.440     18 Vorlage:Kapitel-JP","  5.24%    4.007      4 Vorlage:Ausstrahlung-DE/Folge","  4.17%    3.185      1 ConanWiki:Hauptseite/Bild_der_Woche"]},"cachereport":{"timestamp":"20260509030329","ttl":3600,"transientcontent":true}}});});</script>
+</body>
+</html>

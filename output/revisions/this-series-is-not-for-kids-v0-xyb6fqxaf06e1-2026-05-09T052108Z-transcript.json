@@ -1,0 +1,59 @@
+{
+  "source": "Single comic page (black-and-white manga).",
+  "rating": "Mature (violence/terror; implied assault; partial nudity).",
+  "transcript": [
+    {
+      "panel": "1 (top-left)",
+      "speaker": "Man",
+      "text": "CHIKA... / HEY, GET UP!!"
+    },
+    {
+      "panel": "2 (top-right)",
+      "speaker": "Man",
+      "text": "CHIKAKO?! / CHI,"
+    },
+    {
+      "panel": "3 (middle-left inset)",
+      "speaker": "SFX",
+      "text": "(no clear dialogue; close-up of face in grass)"
+    },
+    {
+      "panel": "4 (bottom large panel)",
+      "speaker": "SFX",
+      "text": "SFX: UWAAAAA"
+    },
+    {
+      "panel": "5 (bottom large panel)",
+      "speaker": "Man",
+      "text": "(screaming; no additional readable words beyond stylized scream marks)"
+    }
+  ],
+  "visualRisks": [
+    "Implied sexual violence/assault: woman appears unconscious in grass with exposed breast; man hovering/holding her; distressed context.",
+    "Nudity/sexual content: visible female breast (explicit nudity).",
+    "Threat/terror: screaming, panic, people in background reacting; potentially violent aftermath (unconscious body).",
+    "Possible non-consensual situation (unconscious person) and vulnerability depiction."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Image",
+      "reason": "Remove explicit nudity and reduce sexual violence implications while keeping the scene’s urgency.",
+      "proposal": "Reframe/ crop panels so the chest area is out of frame; add torn/shifted clothing that fully covers the breast; use shadows/blanket/jacket drape over the torso; avoid angles that emphasize nudity."
+    },
+    {
+      "target": "Image",
+      "reason": "Reduce implied assault framing (man positioned over body) while preserving concern/alarm.",
+      "proposal": "Adjust the man’s pose to kneeling beside (not over) the person, with hands shown checking pulse/shoulders; increase distance; add a clearly protective gesture like placing a jacket over her."
+    },
+    {
+      "target": "Text",
+      "reason": "Clarify intent is medical concern, not possessive or escalating sexual threat.",
+      "proposal": "Replace/augment lines with: “Chika… can you hear me?!” “Someone call for help!” and remove any truncated/ambiguous “CHI,” if it reads as suggestive or unclear."
+    },
+    {
+      "target": "Both",
+      "reason": "Lower intensity for broader audiences (avoid prolonged close-ups of unconscious face + nudity).",
+      "proposal": "Swap the middle close-up with a neutral shot (hand checking breathing, phone calling emergency services) and keep screams as reaction without explicit body exposure."
+    }
+  ]
+}

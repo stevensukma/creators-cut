@@ -1,0 +1,69 @@
+{
+  "source": "User-provided comic page image (single page with multiple panels)",
+  "rating": "Teen+ (horror/violence; implied possible sexual/nudity exposure)",
+  "transcript": [
+    {
+      "panel": "Panel 1 (top-left)",
+      "speaker": "Man",
+      "text": "CHIKA..."
+    },
+    {
+      "panel": "Panel 1 (top-left)",
+      "speaker": "Man",
+      "text": "HEY, GET UP!!"
+    },
+    {
+      "panel": "Panel 2 (top-right)",
+      "speaker": "Man",
+      "text": "CHIKAKO?!"
+    },
+    {
+      "panel": "Panel 2 (top-right)",
+      "speaker": "Man",
+      "text": "CHI,"
+    },
+    {
+      "panel": "Panel 3 (middle-left inset)",
+      "speaker": "(no text)",
+      "text": "(Close-up of a face in the grass; no readable dialogue in this inset.)"
+    },
+    {
+      "panel": "Panel 4 (bottom large panel)",
+      "speaker": "SFX",
+      "text": "UWAAAAA"
+    },
+    {
+      "panel": "Panel 4 (bottom large panel)",
+      "speaker": "Man",
+      "text": "(Screaming; large stylized scream lettering, unreadable beyond indicating panic.)"
+    }
+  ],
+  "visualRisks": [
+    "Implied violence/horror: a person lying motionless in grass; distressed reaction and screaming.",
+    "Potentially sexual/nudity concern: the prone figure’s body is drawn with exposed chest/torso contours that may read as nudity/partial nudity depending on interpretation.",
+    "Fear/panic intensity: large scream SFX and alarmed facial expressions; horror tone.",
+    "Ambiguous age of characters is unclear; if the prone person is or appears young, that would elevate sensitivity (not confirmable from this image)."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Image",
+      "reason": "Reduce nudity/sexualized exposure risk from the prone figure’s body framing.",
+      "proposal": "Reframe or crop to a tighter face-only close-up (keep grass foreground), or add torn clothing/blanket coverage over the torso area; avoid chest/torso emphasis."
+    },
+    {
+      "target": "Image",
+      "reason": "Tone down graphic distress while preserving story beat.",
+      "proposal": "Reduce extreme facial shock lines and enlarge environmental context (wider shot with responders) to shift focus from the body to the urgency of the rescue."
+    },
+    {
+      "target": "Text",
+      "reason": "Keep intensity but avoid prolonged panic scream typography that can heighten horror rating.",
+      "proposal": "Replace extended scream lettering with a shorter reaction line (e.g., “No…!”) while retaining “UWAAAAA” as a brief SFX or removing it."
+    },
+    {
+      "target": "Both",
+      "reason": "Clarify the situation as a rescue/medical emergency rather than exploitative horror.",
+      "proposal": "Add a line like “Call an ambulance!” and depict someone checking pulse/first aid; ensure the prone character is shown with appropriate coverage and non-sexual framing."
+    }
+  ]
+}

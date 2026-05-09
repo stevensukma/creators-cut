@@ -1,0 +1,69 @@
+{
+  "source": "User-provided comic page image",
+  "rating": "Mature (fear/violence implication, possible injury/death; distressed characters)",
+  "transcript": [
+    {
+      "panel": "1 (top-left)",
+      "speaker": "Man (holding someone)",
+      "text": "CHIKA…"
+    },
+    {
+      "panel": "1 (top-left)",
+      "speaker": "Man (holding someone)",
+      "text": "HEY, GET UP!!"
+    },
+    {
+      "panel": "2 (top-right)",
+      "speaker": "Man (standing, shouting)",
+      "text": "CHIKAKO?!"
+    },
+    {
+      "panel": "2 (top-right)",
+      "speaker": "Man (standing, shouting)",
+      "text": "CHI,"
+    },
+    {
+      "panel": "3 (middle-left inset)",
+      "speaker": "(No dialogue; close-up)",
+      "text": "(Close-up of face in grass; no readable text.)"
+    },
+    {
+      "panel": "4 (bottom, large)",
+      "speaker": "SFX (caption)",
+      "text": "SFX: UWAAAAA"
+    },
+    {
+      "panel": "4 (bottom, large)",
+      "speaker": "Man (screaming)",
+      "text": "(Large scream lettering in Japanese-style sound effect; exact characters not fully legible.)"
+    }
+  ],
+  "visualRisks": [
+    "Depicts a person lying face-up in grass with blank/rolled eyes and limp posture, suggesting severe injury or death.",
+    "A distressed man is physically handling the body (grabbing/holding), escalating perceived violence/trauma.",
+    "Intense screaming and panic reactions from bystanders; horror tone.",
+    "Potentially graphic facial expression/eyes (though no explicit gore visible)."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Image (Panel 1)",
+      "reason": "Reduce implication of death/serious injury and physical handling of an unconscious body.",
+      "proposal": "Reframe so the person is clearly alive (visible breathing, eyes partly open/aware) and the man is kneeling nearby rather than gripping/lifting; add a phone/flashlight or checking pulse posture instead of shaking."
+    },
+    {
+      "target": "Image (Panels 3–4)",
+      "reason": "Close-up and wide shot strongly imply a corpse (blank eyes) and heighten horror.",
+      "proposal": "Soften facial details (normal pupils, less rigid expression), reduce the extreme eye-whites, and avoid the most corpse-like angle; optionally obscure with foreground grass or shift to a concerned-by-standers perspective."
+    },
+    {
+      "target": "Text (Panels 2 & 4)",
+      "reason": "High-intensity panic reads as horror/trauma escalation.",
+      "proposal": "Keep urgency but reduce extreme terror: change repeated scream/SFX to calmer urgent calls (e.g., “Chikako! Answer me!”) and replace “UWAAAAA” with “Hey—someone help!” while preserving panel order."
+    },
+    {
+      "target": "Both (Panel 4)",
+      "reason": "Overall maturity tone is driven by composition + scream typography.",
+      "proposal": "Reduce oversized scream lettering and add context that help is arriving (a bystander saying “Call an ambulance!”) to shift from horror to emergency response."
+    }
+  ]
+}

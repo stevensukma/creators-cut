@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creator’s Cut</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Project progress">
+        <div class="brand-block">
+          <div class="brand-mark" aria-hidden="true">CC</div>
+          <div>
+            <p class="eyebrow">Comic adaptation desk</p>
+            <h1>Creator’s Cut</h1>
+          </div>
+        </div>
+
+        <nav class="steps" aria-label="Demo flow">
+          <button class="step is-active" data-step-target="project">
+            <span>01</span>
+            Project brief
+          </button>
+          <button class="step" data-step-target="upload" disabled>
+            <span>02</span>
+            Panel import
+          </button>
+          <button class="step" data-step-target="transcript" disabled>
+            <span>03</span>
+            Transcript
+          </button>
+          <button class="step" data-step-target="review" disabled>
+            <span>04</span>
+            Safety pass
+          </button>
+          <button class="step" data-step-target="confirm" disabled>
+            <span>05</span>
+            Rewrite loop
+          </button>
+          <button class="step" data-step-target="output" disabled>
+            <span>06</span>
+            Regenerated panel
+          </button>
+        </nav>
+
+        <section class="brief-snapshot" aria-live="polite">
+          <p class="section-label">Current brief</p>
+          <dl>
+            <div>
+              <dt>Project</dt>
+              <dd id="snapshot-name">Untitled adaptation</dd>
+            </div>
+            <div>
+              <dt>Target maturity</dt>
+              <dd id="snapshot-audience">Chosen at inference</dd>
+            </div>
+            <div>
+              <dt>Context</dt>
+              <dd id="snapshot-context">Mystery case adaptation brief.</dd>
+            </div>
+          </dl>
+        </section>
+      </aside>
+
+      <main class="workspace">
+        <section class="view is-visible" id="view-project" aria-labelledby="project-title">
+          <div class="view-heading">
+            <p class="eyebrow">Step 01</p>
+            <h2 id="project-title">Create an adaptation project</h2>
+            <p>
+              Set the editorial target before the panel is analyzed. The AI uses this brief to
+              distinguish story-critical material from content that needs adjustment.
+            </p>
+          </div>
+
+          <form id="project-form" class="project-form">
+            <label>
+              Project name
+              <input
+                id="project-name"
+                name="projectName"
+                type="text"
+                value="Detective Conan Case Adaptation"
+                autocomplete="off"
+                required
+              />
+            </label>
+
+            <label class="source-rating-field">
+              Source maturity
+              <select id="source-rating" name="sourceRating">
+                <option>ALL AGES</option>
+                <option selected>TEEN</option>
+                <option>TEEN PLUS</option>
+                <option>MATURE</option>
+              </select>
+            </label>
+
+            <section class="rating-guide" aria-label="Maturity rating guide">
+              <article>
+                <strong>ALL AGES</strong>
+                <p>
+                  May suit readers of any age. Mild language and fantasy violence are acceptable;
+                  no swearing or nudity.
+                </p>
+              </article>
+              <article>
+                <strong>TEEN</strong>
+                <p>
+                  May suit early teens and older. Can include violence, infrequent strong language,
+                  suggestive themes, crude humor, alcohol or tobacco use.
+                </p>
+              </article>
+              <article>
+                <strong>TEEN PLUS</strong>
+                <p>
+                  May suit older teens and adults. Can include intense or gory violence, sexual
+                  content, frequent strong language, alcohol, tobacco or substance use.
+                </p>
+              </article>
+              <article>
+                <strong>MATURE</strong>
+                <p>
+                  Adults only. May contain extreme violence, mature themes and graphic depictions.
+                </p>
+              </article>
+            </section>
+
+            <label>
+              Comic context
+              <textarea id="comic-context" name="comicContext" rows="10">Original case premise: a youth detective story inspired by the deduction rhythm of Detective Conan, but with an original cast, location, and mystery. The scene takes place during a rainy museum gala where a rare moonstone brooch disappears moments after the lights flicker. Character A is the young detective lead: observant, calm under pressure, and visually associated with glasses, a notebook, and a magnifying-glass close-up. Character B is a classmate witness who reacts emotionally but notices small social details that help the case. Character C is a nervous recurring suspect with a sharp silhouette, formal clothes, and suspicious timing, but the adaptation should avoid making them look monstrous or threatening beyond the evidence.
+
+Story context: the panel or page should preserve a classic mystery structure: setup, clue discovery, misdirection, deduction, and a reveal beat. The detective notices a wet umbrella mark under the display case, a glove thread caught on the velvet rope, and a reflection in the moonstone that contradicts the suspect's alibi. The adaptation should keep the cleverness of the clue chain and the satisfaction of the deduction, not flatten the scene into a generic safety edit.
+
+Tone and composition notes: keep the manga-style pacing, expressive reaction faces, speed lines, dramatic close-ups, clue callouts, and panel-to-panel suspense. Preserve the clue-board composition, magnifying-glass close-up, sharp detective deduction beat, expressive reactions, and mystery atmosphere. The safest version should still feel tense, stylish, and smart.
+
+Maturity adaptation guidance: soften graphic crime-scene details, adult threats, fear-heavy imagery, visible injury, harsh intimidation, gore-like marks, alcohol/tobacco prominence, and strong language. Replace grim or explicit danger with puzzle tension, chase urgency, comic surprise, environmental suspense, and age-appropriate stakes. If a fix is needed, prefer edits that preserve the original panel layout, character acting, visual silhouettes, clue readability, and story logic. Treat the goal as comic-native editorial adaptation for a younger release, not censorship that erases the mystery.</textarea>
+            </label>
+
+            <section class="asset-builder" aria-label="Project asset references">
+              <div class="section-title-row">
+                <div>
+                  <p class="section-label">Asset references</p>
+                  <h3>Characters, props, locations, and style anchors</h3>
+                </div>
+                <span class="status-chip" id="asset-count">14 assets</span>
+              </div>
+
+              <div class="asset-form">
+                <label>
+                  Asset name
+                  <input id="asset-name" type="text" value="Museum curator" autocomplete="off" />
+                </label>
+                <label>
+                  Asset type
+                  <select id="asset-type">
+                    <option>Character</option>
+                    <option>Prop</option>
+                    <option>Location</option>
+                    <option>Style reference</option>
+                  </select>
+                </label>
+                <label>
+                  Reference notes
+                  <input
+                    id="asset-notes"
+                    type="text"
+                    value="Elegant witness with formal posture, white gloves, and guarded expressions."
+                    autocomplete="off"
+                  />
+                </label>
+                <button class="secondary-action" id="add-asset" type="button">Add asset</button>
+              </div>
+
+              <div class="asset-grid" id="asset-grid"></div>
+              <input id="asset-image-input" type="file" accept="image/*" tabindex="-1" aria-hidden="true" hidden />
+            </section>
+
+            <div class="tag-field" aria-label="Protected creative intent tags">
+              <label class="check-pill">
+                <input type="checkbox" checked />
+                Preserve panel layout
+              </label>
+              <label class="check-pill">
+                <input type="checkbox" checked />
+                Keep character acting
+              </label>
+              <label class="check-pill">
+                <input type="checkbox" checked />
+                Maintain story beat
+              </label>
+              <label class="check-pill">
+                <input type="checkbox" />
+                Match publisher style guide
+              </label>
+            </div>
+
+            <button class="primary-action" type="submit">Create project</button>
+          </form>
+        </section>
+
+        <section class="view" id="view-upload" aria-labelledby="upload-title">
+          <div class="view-heading compact">
+            <p class="eyebrow">Step 02</p>
+            <h2 id="upload-title">Import the comic panel</h2>
+            <p>
+              Drop in a panel or use a demo panel. The workspace keeps the original and the
+              adapted version side by side for editorial review.
+            </p>
+          </div>
+
+          <div class="panel-import-layout">
+            <div class="upload-zone" id="upload-zone">
+              <input id="panel-file" type="file" accept="image/*" tabindex="-1" aria-hidden="true" hidden />
+              <div class="upload-copy">
+                <strong>Drop panel art here</strong>
+                <span>PNG, JPG, or WebP. The demo can also start with a generated sample.</span>
+              </div>
+              <div class="upload-actions">
+                <button class="secondary-action" id="choose-file" type="button">Choose file</button>
+                <button class="secondary-action" id="use-demo" type="button">Use demo panel 1</button>
+                <button class="secondary-action" id="use-forest-demo" type="button">Use demo panel 2</button>
+              </div>
+            </div>
+
+            <div class="panel-frame">
+              <div class="frame-toolbar">
+                <span>Original panel</span>
+                <span id="panel-status">Awaiting import</span>
+              </div>
+              <canvas id="original-canvas" width="900" height="620" aria-label="Original comic panel preview"></canvas>
+            </div>
+          </div>
+
+          <section class="context-panels" aria-label="Sequential context panels">
+            <div class="section-title-row">
+              <div>
+                <p class="section-label">Sequential context</p>
+                <h3>Optional neighboring panels</h3>
+              </div>
+              <span class="status-chip">Context only</span>
+            </div>
+            <div class="context-panel-grid">
+              <article class="context-panel-card">
+                <div class="context-panel-thumb" aria-hidden="true">
+                  <span>Before</span>
+                </div>
+                <div>
+                  <strong>Panel before</strong>
+                  <p>Example slot for the prior beat, used by editors to understand setup.</p>
+                  <button class="secondary-action" type="button" data-context-panel="before">
+                    Add panel before
+                  </button>
+                </div>
+              </article>
+              <article class="context-panel-card">
+                <div class="context-panel-thumb" aria-hidden="true">
+                  <span>After</span>
+                </div>
+                <div>
+                  <strong>Panel after</strong>
+                  <p>Example slot for the next beat, useful for continuity and pacing review.</p>
+                  <button class="secondary-action" type="button" data-context-panel="after">
+                    Add panel after
+                  </button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <div class="bottom-bar">
+            <button class="ghost-action" data-back="project" type="button">Back</button>
+            <button class="primary-action" id="generate-transcript" type="button" disabled>
+              Generate transcript
+            </button>
+          </div>
+        </section>
+
+        <section class="view" id="view-transcript" aria-labelledby="transcript-title">
+          <div class="view-heading compact">
+            <p class="eyebrow">Step 03</p>
+            <h2 id="transcript-title">Transcript and visual read</h2>
+            <p>
+              The model separates spoken dialogue, captions, and visual risks so editorial fixes
+              can target words, art, or both.
+            </p>
+          </div>
+
+          <section class="panel-frame transcript-panel-review" aria-label="Original panel review">
+            <div class="frame-toolbar">
+              <span>Original image preview</span>
+              <span id="transcript-panel-status">Review source</span>
+            </div>
+            <canvas
+              id="transcript-panel-canvas"
+              width="820"
+              height="1040"
+              aria-label="Original panel shown with transcript"
+            ></canvas>
+          </section>
+
+          <div class="analysis-grid">
+            <section class="transcript-editor" aria-label="Editable transcript">
+              <div class="section-title-row">
+                <div>
+                  <p class="section-label">Script draft</p>
+                  <h3>Generated transcript</h3>
+                </div>
+                <span class="status-chip">Screenplay view</span>
+              </div>
+              <div class="script-toolbar" aria-hidden="true">
+                <span>Moonlight Sonata sample</span>
+                <span>Editable OCR draft</span>
+              </div>
+              <div id="transcript-lines" class="transcript-lines"></div>
+              <button class="secondary-action" id="add-line" type="button">Add line</button>
+            </section>
+
+            <div class="analysis-side">
+              <section class="visual-notes" aria-label="Visual notes">
+                <div class="section-title-row">
+                  <h3>Panel read</h3>
+                  <span class="status-chip accent">Image + text</span>
+                </div>
+                <ul id="visual-note-list"></ul>
+              </section>
+            </div>
+          </div>
+
+          <section class="inference-settings" aria-label="Inference settings">
+            <div>
+              <p class="section-label">Inference target</p>
+              <h3>Choose the maturity rating for this adaptation pass</h3>
+              <p>
+                The same project can be analyzed for different release targets without rebuilding
+                the comic brief or asset library.
+              </p>
+            </div>
+            <label>
+              Target maturity
+              <select id="target-audience" name="targetAudience">
+                <option selected>ALL AGES</option>
+                <option>TEEN</option>
+                <option>TEEN PLUS</option>
+                <option disabled>MATURE</option>
+              </select>
+            </label>
+          </section>
+
+          <div class="bottom-bar">
+            <button class="ghost-action" data-back="upload" type="button">Back</button>
+            <button class="primary-action" id="run-compliance" type="button">
+              Detect non-compliance
+            </button>
+          </div>
+        </section>
+
+        <section class="view" id="view-review" aria-labelledby="review-title">
+          <div class="view-heading compact">
+            <p class="eyebrow">Step 04</p>
+            <h2 id="review-title">AI non-compliance flags</h2>
+            <p>
+              Select the flagged issues the artist wants to resolve. Each item shows the problem,
+              severity, affected surface, and safer replacement.
+            </p>
+          </div>
+
+          <div class="review-shell">
+            <div class="score-strip">
+              <div>
+                <span>Detected level</span>
+                <strong id="detected-level">TEEN PLUS</strong>
+              </div>
+              <div>
+                <span>Target maturity</span>
+                <strong id="target-level">ALL AGES</strong>
+              </div>
+              <div>
+                <span>Flagged items</span>
+                <strong id="flagged-count">3</strong>
+              </div>
+            </div>
+
+            <div id="fix-list" class="fix-list"></div>
+          </div>
+
+          <div class="bottom-bar">
+            <button class="ghost-action" data-back="transcript" type="button">Back</button>
+            <button class="secondary-action" id="regenerate-proposal" type="button">
+              Regenerate flags
+            </button>
+            <button class="primary-action" id="apply-fixes" type="button">
+              Run rewrite loop
+            </button>
+          </div>
+        </section>
+
+        <section class="view" id="view-confirm" aria-labelledby="confirm-title">
+          <div class="view-heading compact">
+            <p class="eyebrow">Step 05</p>
+            <h2 id="confirm-title">Agent rewrite iteration</h2>
+            <p>
+              Watch the adaptation agent work through selected flags, run a maturity check, and
+              prepare a transcript candidate for artist approval.
+            </p>
+          </div>
+
+          <details class="agent-loop" aria-label="Agent iteration loop">
+            <summary class="agent-loop-summary">
+              <div>
+                <p class="section-label">Visible agent loop</p>
+                <h3>Rewrite, check, revise</h3>
+              </div>
+              <span class="status-chip accent">Approval gate</span>
+            </summary>
+            <div id="agent-loop-steps" class="agent-loop-steps"></div>
+          </details>
+
+          <div class="handoff-grid transcript-confirmation">
+            <section>
+              <h3>Source transcript</h3>
+              <div id="original-transcript" class="final-transcript transcript-before"></div>
+            </section>
+            <section>
+              <h3>Candidate transcript</h3>
+              <div id="final-transcript" class="final-transcript transcript-after"></div>
+            </section>
+            <section class="fix-summary">
+              <h3>Selected issue fixes</h3>
+              <ul id="confirm-fix-list"></ul>
+            </section>
+          </div>
+
+          <div class="bottom-bar">
+            <button class="ghost-action" data-back="review" type="button">Back</button>
+            <button class="primary-action" id="confirm-transcript" type="button">
+              Confirm transcript and regenerate panel
+            </button>
+          </div>
+        </section>
+
+        <section class="view" id="view-output" aria-labelledby="output-title">
+          <div class="view-heading compact">
+            <p class="eyebrow">Step 06</p>
+            <h2 id="output-title">Regenerated adaptation</h2>
+            <p>
+              The first-generation adapted panel appears after the artist approves the rewritten
+              transcript.
+            </p>
+          </div>
+
+          <div class="compare-layout">
+            <div class="panel-frame">
+              <div class="frame-toolbar">
+                <span>Original</span>
+                <span>Locked reference</span>
+              </div>
+              <canvas id="compare-original-canvas" width="900" height="620"></canvas>
+            </div>
+            <div class="panel-frame adapted">
+              <div class="frame-toolbar">
+                <span>Adapted</span>
+                <span id="applied-count">0 fixes applied</span>
+              </div>
+              <canvas id="adapted-canvas" width="900" height="620"></canvas>
+            </div>
+          </div>
+
+          <div class="handoff-grid">
+            <section>
+              <h3>Applied edit checklist</h3>
+              <ul id="applied-list"></ul>
+            </section>
+            <section>
+              <h3>Generation source</h3>
+              <ul id="generation-source-list"></ul>
+            </section>
+          </div>
+
+          <div class="bottom-bar">
+            <button class="ghost-action" data-back="confirm" type="button">Back</button>
+            <button class="secondary-action" id="new-pass" type="button">Run another pass</button>
+            <button class="primary-action" id="export-brief" type="button">Export review brief</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

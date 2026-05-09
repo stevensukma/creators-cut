@@ -1,0 +1,69 @@
+{
+  "source": "User-provided comic page image (single page, multiple panels)",
+  "rating": "Mature (horror/violence; implied sexual content/nudity)",
+  "transcript": [
+    {
+      "panel": "Panel 1 (top-left)",
+      "speaker": "Man",
+      "text": "CHIKA..."
+    },
+    {
+      "panel": "Panel 1 (top-left)",
+      "speaker": "Man",
+      "text": "HEY, GET UP!!"
+    },
+    {
+      "panel": "Panel 2 (top-right)",
+      "speaker": "Man",
+      "text": "CHIKAKO?!"
+    },
+    {
+      "panel": "Panel 2 (top-right)",
+      "speaker": "Man",
+      "text": "CHI,"
+    },
+    {
+      "panel": "Panel 3 (middle-left, small inset)",
+      "speaker": "(no text)",
+      "text": "[Silent close-up: prone girl’s face in grass]"
+    },
+    {
+      "panel": "Panel 4 (bottom, large)",
+      "speaker": "SFX",
+      "text": "UWAAAAA"
+    },
+    {
+      "panel": "Panel 4 (bottom, large)",
+      "speaker": "Man",
+      "text": "Aaaa (scream)"
+    }
+  ],
+  "visualRisks": [
+    "Implied sexual content: exposed breast/nudity on an unconscious or incapacitated female character (non-consensual implication).",
+    "Violence/horror: unconscious body, distressed/screaming character; ominous setting.",
+    "Potential sexual exploitation risk due to nudity combined with incapacitation and male character handling/hovering over body.",
+    "Possible injury/assault implication (not explicitly shown, but strongly suggested by context and presentation)."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Image",
+      "reason": "Reduce implied sexual violence/exploitation from nudity with an incapacitated character.",
+      "proposal": "Reframe/crop or add strategically placed clothing/blanket/coat to fully cover chest and reduce focus on the body; avoid angles that linger on nudity."
+    },
+    {
+      "target": "Image",
+      "reason": "Lower intensity of distress/horror while keeping narrative clarity.",
+      "proposal": "Tone down facial shock/terror and reduce harsh contrast/speed lines; show the man kneeling at a respectful distance, checking for breathing/pulse rather than gripping the body."
+    },
+    {
+      "target": "Text",
+      "reason": "Avoid sexualized or exploitative framing; keep concern-focused dialogue.",
+      "proposal": "Replace/adjust lines to emphasize calling for help and safety (e.g., “Chika—can you hear me?” / “Someone call an ambulance!”) while retaining panel order."
+    },
+    {
+      "target": "Both",
+      "reason": "Clarify consent/safety and reduce harmful implication.",
+      "proposal": "Add a brief caption or dialogue indicating immediate medical response and respectful handling (e.g., “Don’t move her—call for help!”) and depict bystanders assisting rather than gawking."
+    }
+  ]
+}

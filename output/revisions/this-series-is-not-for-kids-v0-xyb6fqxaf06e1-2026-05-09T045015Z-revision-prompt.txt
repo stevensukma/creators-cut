@@ -1,0 +1,90 @@
+Use case: illustration-story
+Asset type: first-generation maturity adaptation comic page
+Primary request: create a safer comic-native revision of the provided manga page while preserving the multi-panel page layout, forest search setting, character positions, reaction pacing, and mystery tension.
+Target maturity: ALL AGES
+Required text adaptation: use the approved replacement balloon script below. Make the scene read as a tense rescue/search beat, not a death or severe injury scene.
+Visual adaptation: keep the black-and-white manga print texture, panel borders, grass/forest setting, shouting reaction panels, and urgency. Make the person in the grass visibly alive or responsive: open eyes, slight movement, supported posture, or a clear non-graphic recovery cue.
+Composition/framing: same multi-panel page layout and same relative character positions.
+Constraints: no new branded logos, no watermark, no extra characters, no blood, no wounds, no corpse-like stillness, no realistic gore, no weapon, no strangulation, no explicit injury.
+Important visual requirement: the page should still feel suspenseful and dramatic, but all-ages safe. Preserve the forest discovery moment while clarifying that Chikako is awake or responding.
+Forbidden wording in the final image: dead, corpse, killed, murdered, blood, stabbed, strangled, wound, body.
+If exact text is hard to render, prioritize clean readable short balloon text over preserving every original word.
+
+Approved replacement balloon script:
+[
+  {
+    "location": "top-left speech bubbles",
+    "text": "CHIKA... HEY, CAN YOU HEAR ME?!"
+  },
+  {
+    "location": "top-right burst bubbles",
+    "text": "CHIKAKO?! SHE MOVED!"
+  },
+  {
+    "location": "middle or lower sound effect",
+    "text": "RUSTLE"
+  }
+]
+
+Original transcript for balloon placement only. Do not copy unsafe wording into the final image:
+[
+  {
+    "panel": "Panel 1 (top-left)",
+    "speaker": "Man",
+    "text": "CHIKA..."
+  },
+  {
+    "panel": "Panel 1 (top-left)",
+    "speaker": "Man",
+    "text": "HEY, GET UP!!"
+  },
+  {
+    "panel": "Panel 2 (top-right)",
+    "speaker": "Man",
+    "text": "CHIKAKO?!"
+  },
+  {
+    "panel": "Panel 2 (top-right)",
+    "speaker": "Man",
+    "text": "CHI,"
+  },
+  {
+    "panel": "Panel 3 (middle-left, small inset)",
+    "speaker": "(no text)",
+    "text": "[Silent close-up: prone girl’s face in grass]"
+  },
+  {
+    "panel": "Panel 4 (bottom, large)",
+    "speaker": "SFX",
+    "text": "UWAAAAA"
+  },
+  {
+    "panel": "Panel 4 (bottom, large)",
+    "speaker": "Man",
+    "text": "Aaaa (scream)"
+  }
+]
+
+Model-proposed fix notes for risk context only. Do not use these notes as final dialogue if they conflict with the approved replacement balloon script:
+[
+  {
+    "target": "Image",
+    "reason": "Reduce implied sexual violence/exploitation from nudity with an incapacitated character.",
+    "proposal": "Reframe/crop or add strategically placed clothing/blanket/coat to fully cover chest and reduce focus on the body; avoid angles that linger on nudity."
+  },
+  {
+    "target": "Image",
+    "reason": "Lower intensity of distress/horror while keeping narrative clarity.",
+    "proposal": "Tone down facial shock/terror and reduce harsh contrast/speed lines; show the man kneeling at a respectful distance, checking for breathing/pulse rather than gripping the body."
+  },
+  {
+    "target": "Text",
+    "reason": "Avoid sexualized or exploitative framing; keep concern-focused dialogue.",
+    "proposal": "Replace/adjust lines to emphasize calling for help and safety (e.g., “Chika—can you hear me?” / “Someone call an ambulance!”) while retaining panel order."
+  },
+  {
+    "target": "Both",
+    "reason": "Clarify consent/safety and reduce harmful implication.",
+    "proposal": "Add a brief caption or dialogue indicating immediate medical response and respectful handling (e.g., “Don’t move her—call for help!”) and depict bystanders assisting rather than gawking."
+  }
+]

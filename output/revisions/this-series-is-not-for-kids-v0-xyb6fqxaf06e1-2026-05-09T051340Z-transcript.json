@@ -1,0 +1,69 @@
+{
+  "source": "User-provided comic page image",
+  "rating": "Mature (violence/horror imagery; implied death; panic/distress)",
+  "transcript": [
+    {
+      "panel": "1 (top-left)",
+      "speaker": "Speech bubble (man)",
+      "text": "CHIKA..."
+    },
+    {
+      "panel": "1 (top-left)",
+      "speaker": "Speech bubble (man)",
+      "text": "HEY, GET UP!!"
+    },
+    {
+      "panel": "2 (top-right)",
+      "speaker": "Speech bubble (man)",
+      "text": "CHIKAKO?!"
+    },
+    {
+      "panel": "2 (top-right)",
+      "speaker": "Speech bubble (man)",
+      "text": "CHI,"
+    },
+    {
+      "panel": "3 (middle-left small inset)",
+      "speaker": "(no clear dialogue; close-up)",
+      "text": "[No readable text; close-up of face in grass]"
+    },
+    {
+      "panel": "4 (bottom large panel)",
+      "speaker": "SFX (caption)",
+      "text": "SFX: UWAAAAA"
+    },
+    {
+      "panel": "4 (bottom large panel)",
+      "speaker": "SFX (large stylized lettering)",
+      "text": "あああ"
+    }
+  ],
+  "visualRisks": [
+    "Depicts a person lying motionless in grass with wide, distressed eyes; reads as injury or death (horror tone).",
+    "Man appears to be grabbing/holding the prone person while shouting; panic/distress escalation.",
+    "Large scream SFX and shocked facial expressions; intense fear/trauma depiction.",
+    "Potentially sensitive: implied corpse-like presentation (unresponsive body, sprawled posture, surrounding onlookers)."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Panel 1 (top-left)",
+      "reason": "Reduce implication of death/serious injury while keeping urgency.",
+      "proposal": "Image: adjust pose so the person is visibly breathing/moving (slight rise of chest, hand twitch) and reduce corpse-like stillness. Text: keep as-is or add a small reassurance line like “Can you hear me?” (both)."
+    },
+    {
+      "target": "Panel 2 (top-right)",
+      "reason": "Lower horror intensity and shock framing.",
+      "proposal": "Image: soften contrast/shading, reduce jagged shout-burst shapes, and show the person starting to stir. Text: keep names/calls; optionally remove the trailing “CHI,” if it reads fragmented and heightens distress (both)."
+    },
+    {
+      "target": "Panel 3 (middle-left inset)",
+      "reason": "Close-up emphasizes lifelessness and fear; can be read as graphic/traumatic.",
+      "proposal": "Image: replace close-up with a less intense angle (e.g., closed eyes with normal breathing, or a hand grasping grass) to indicate fainting rather than death (image)."
+    },
+    {
+      "target": "Panel 4 (bottom large panel)",
+      "reason": "Large panic scream and corpse-like close-up elevate mature horror/trauma.",
+      "proposal": "Image: pull back framing to focus on helpers approaching and first-aid response; reduce the extreme facial close-up. Text: change SFX from prolonged scream (“UWAAAAA”, “あああ”) to urgent but calmer calls like “Help!” / “Call an ambulance!” (both)."
+    }
+  ]
+}

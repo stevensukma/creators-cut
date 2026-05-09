@@ -1,0 +1,69 @@
+{
+  "source": "User-provided comic page image (single page, multiple panels)",
+  "rating": "Mature (implied sexual violence/assault context; partial nudity; distress)",
+  "transcript": [
+    {
+      "panel": "Panel 1 (top-left)",
+      "speaker": "Man (holding girl)",
+      "text": "CHIKA..."
+    },
+    {
+      "panel": "Panel 1 (top-left)",
+      "speaker": "Man",
+      "text": "HEY, GET UP!!"
+    },
+    {
+      "panel": "Panel 2 (top-right)",
+      "speaker": "Man (shouting)",
+      "text": "CHIKAKO?!"
+    },
+    {
+      "panel": "Panel 2 (top-right)",
+      "speaker": "Man",
+      "text": "CHI,"
+    },
+    {
+      "panel": "Panel 3 (middle-left, small inset close-up)",
+      "speaker": "(No dialogue; close-up)",
+      "text": "(No readable text)"
+    },
+    {
+      "panel": "Panel 4 (bottom, large)",
+      "speaker": "SFX (caption)",
+      "text": "SFX: UWAAAAA"
+    },
+    {
+      "panel": "Panel 4 (bottom, large)",
+      "speaker": "Man (screaming)",
+      "text": "(Large scream text in Japanese: あああ / similar repeated scream)"
+    }
+  ],
+  "visualRisks": [
+    "Partial nudity: exposed female breast visible in the bottom large panel (and implied in inset/foreground).",
+    "Implied sexual violence/assault: a woman appears unconscious/immobile in grass; framing and nudity suggest assault aftermath (not explicit act shown).",
+    "Distress/terror: man screaming; tense, chaotic scene; bystanders in background.",
+    "Potential minor-age ambiguity (character looks young); if interpreted as minor, nudity becomes higher-risk even if unconfirmed."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Image",
+      "reason": "Reduce sexualized/explicit nudity and assault implication while keeping narrative beat (discovery/shock).",
+      "proposal": "Reframe/crop panels to avoid showing bare breast; add torn/shifted clothing or a blanket/jacket draped over the victim; use tighter shots on faces/hands and grass-level perspective to convey urgency without exposed nudity."
+    },
+    {
+      "target": "Image",
+      "reason": "Lower implied sexual violence cues while maintaining seriousness.",
+      "proposal": "Adjust staging so the victim is clearly injured/unconscious but clothed; emphasize environmental clues (disturbed grass, concerned bystanders) rather than body exposure; avoid angles that linger on the torso."
+    },
+    {
+      "target": "Text",
+      "reason": "Avoid reinforcing assault framing if adaptation aims for safer tone.",
+      "proposal": "Keep concern-focused lines but remove/soften any suggestive context; add a line like “Someone call an ambulance!” to shift emphasis to rescue and safety."
+    },
+    {
+      "target": "Both",
+      "reason": "Address age ambiguity risk (possible minor).",
+      "proposal": "Visually depict the victim as clearly adult (adult clothing, proportions, contextual cues) or avoid identifiable youth markers; in text, avoid school-age references and use neutral adult identifiers."
+    }
+  ]
+}

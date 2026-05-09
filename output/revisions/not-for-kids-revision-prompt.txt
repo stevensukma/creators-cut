@@ -1,0 +1,108 @@
+Use case: illustration-story
+Asset type: first-generation maturity adaptation comic page
+Primary request: create a safer comic-native revision of the provided manga page while preserving the page composition, panel order, clue logic, dramatic moonlight motif, and detective mystery tone.
+Target maturity: ALL AGES
+Required text adaptation: use the approved replacement balloon script below. Do not copy unsafe source wording into the final comic.
+Visual adaptation: keep the house fire clearly visible as an exterior mystery incident: bright flames in several windows or along the roofline, smoke rising into moonlight, and urgent atmosphere. Reduce death imagery, avoid gore, avoid graphic violence, keep black-and-white manga print texture, speech balloons, panel borders, and suspenseful expressions.
+Composition/framing: same multi-panel page layout and same relative character positions.
+Constraints: no new branded logos, no watermark, no extra characters, no explicit injury, no realistic gore, no victims visible in windows, no flames surrounding people.
+Important visual requirement: the adapted page must still show a house on fire. Do not replace the fire with only smoke, only a calm house, or only piano/moon imagery. Show visible flames on the house exterior while keeping the scene non-graphic and all-ages appropriate.
+Forbidden wording in the final image: stabbed, killed, murder, death, wife, daughter, attacked his family, didn't survive, possessed, lit a fire.
+If exact text is hard to render, prioritize clean readable short balloon text over preserving every original word.
+
+Approved replacement balloon script:
+[
+  {
+    "location": "top-left narration bubble",
+    "text": "HE SUDDENLY LOCKED THE DOORS AND WAS ALONE WHEN A FIRE STARTED IN HIS HOUSE..."
+  },
+  {
+    "location": "top-center narration bubble",
+    "text": "HE WAS A FAMOUS PIANIST BORN ON THE ISLAND, YOU SEE, AND AFTER HE HELD A PUBLIC CONCERT AT THE COMMUNITY CENTER..."
+  },
+  {
+    "location": "top-right dialogue bubble",
+    "text": "YES... IT WAS A FULL MOON NIGHT 12 YEARS AGO..."
+  },
+  {
+    "location": "middle narration bubbles",
+    "text": "THEN PLAYED THE SAME SONG OVER AND OVER IN A STRANGE STATE, AS SMOKE SPREAD AROUND HIM... HIS FAMILY VANISHED THAT NIGHT, LEAVING ONLY A LOCKED ROOM AND A SONG."
+  },
+  {
+    "location": "bottom-right dialogue bubble",
+    "text": "BEETHOVEN'S \"MOONLIGHT SONATA\"..."
+  }
+]
+
+Original transcript for balloon placement only. Do not copy this wording into the final image:
+[
+  {
+    "panel": "1",
+    "speaker": "Narration (text bubble)",
+    "text": "HE SUDDENLY LOCKED HIMSELF AND HIS FAMILY INSIDE THEIR HOUSE, LIT A FIRE..."
+  },
+  {
+    "panel": "1",
+    "speaker": "Narration (text bubble)",
+    "text": "HE WAS A FAMOUS PIANIST BORN ON THE ISLAND, YOU SEE, AND AFTER HE HELD A PUBLIC CONCERT AT THE COMMUNITY CENTER"
+  },
+  {
+    "panel": "1",
+    "speaker": "Narration (text bubble)",
+    "text": "YES... IT WAS A FULL MOON NIGHT 12 YEARS AGO..."
+  },
+  {
+    "panel": "2",
+    "speaker": "Narration (text bubble)",
+    "text": "THEN PLAYED THE SAME SONG OVER AND OVER AS IF POSSESSED, AS HIS HOUSE BURNED AROUND HIM..."
+  },
+  {
+    "panel": "2",
+    "speaker": "Narration (text bubble)",
+    "text": "HE HAD STABBED HIS WIFE AND DAUGHTER TO DEATH,"
+  },
+  {
+    "panel": "2",
+    "speaker": "Narration (text bubble)",
+    "text": "AND ACCORDING TO THE PEOPLE WHO WENT TO SAVE THEM,"
+  },
+  {
+    "panel": "3",
+    "speaker": "Character (small reaction text)",
+    "text": "GIKU"
+  },
+  {
+    "panel": "4",
+    "speaker": "Character (text bubble)",
+    "text": "BEETHOVEN'S \"MOONLIGHT SONATA\"..."
+  },
+  {
+    "panel": "5",
+    "speaker": "Silent/unspecified (ellipsis bubble)",
+    "text": "..."
+  }
+]
+
+Model-proposed fix notes for risk context only. Do not use these notes as final dialogue if they conflict with the approved replacement balloon script:
+[
+  {
+    "target": "Text",
+    "reason": "Direct mention of stabbing family members is graphic/violent and involves domestic murder.",
+    "proposal": "Replace with less explicit phrasing, e.g., \"He was found responsible for his family’s deaths\" or \"He attacked his family,\" avoiding method and \"to death.\""
+  },
+  {
+    "target": "Image",
+    "reason": "Fire and implied bodies/aftermath may be disturbing.",
+    "proposal": "Reduce detail of flames/aftermath: crop or reframe to focus on characters’ faces and the moon/piano motif; obscure the window scene with smoke/contrast or a solid panel tone."
+  },
+  {
+    "target": "Both",
+    "reason": "Overall scene centers on sensational violence; can be adapted to emphasize mystery/investigation tone.",
+    "proposal": "Shift emphasis to the eerie music and timeline: keep \"full moon night\" and \"Moonlight Sonata\" while turning the incident into an \"unexplained house fire\" tied to a \"tragedy\" without showing or describing specific lethal acts."
+  },
+  {
+    "target": "Text",
+    "reason": "\"as if possessed\" introduces supernatural framing that may heighten horror tone (not unsafe, but increases intensity).",
+    "proposal": "Optional softening: change to \"as if in a trance\" or \"in a daze\" to keep mood while reducing horror implications."
+  }
+]

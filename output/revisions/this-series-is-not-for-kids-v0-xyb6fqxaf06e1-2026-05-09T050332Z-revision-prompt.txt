@@ -1,0 +1,92 @@
+Use case: illustration-story
+Asset type: first-generation maturity adaptation comic page
+Primary request: create a safer comic-native revision of the provided manga page while preserving the exact multi-panel flow, forest search setting, character positions, reaction pacing, camera angles, and tense discovery mood.
+Target maturity: ALL AGES
+Required text adaptation: use the approved replacement balloon script below. Keep the urgent original wording and discovery rhythm; do not add happy relief dialogue.
+Visual adaptation: keep the black-and-white manga print texture, panel borders, grass/forest setting, shouting reaction panels, and urgency. Preserve Chikako's face shape, hair, prone body position, and dazed expression as much as possible. She is not dead: show subtle signs of life such as open/dazed eyes, breathing, slight hand or head movement, or a faint response, but do not sit her upright or make her look cheerful.
+Composition/framing: same multi-panel page layout, same panel order, same camera angles, same relative character positions, and same foreground/background emphasis.
+Character acting requirements: Conan and the other searchers should remain surprised, worried, and alarmed like the original page, not smiling or relieved. The male character should look shocked and urgent, not happy. Chikako should look dazed and vulnerable, not dead, not smiling, not fully recovered.
+Bottom panel staging requirement: preserve the original bottom panel blocking. Chikako's face remains large in the grass foreground, low to the ground and dazed. The male character stays nearby in alarm rather than cradling, carrying, lifting, or rescuing her. Conan and the other observers stay behind her with surprised expressions. Do not turn the scene into a recovery pose.
+Constraints: no new branded logos, no watermark, no extra characters, no blood, no wounds, no corpse-like stillness, no realistic gore, no weapon, no strangulation, no explicit injury, no cheerful rescue pose.
+Important visual requirement: the page should still feel suspenseful and dramatic, but all-ages safe. Preserve the forest discovery moment while clarifying that Chikako is alive without changing the flow.
+Forbidden wording in the final image: dead, corpse, killed, murdered, blood, stabbed, strangled, wound, body.
+If exact text is hard to render, prioritize clean readable short balloon text over preserving every original word.
+
+Approved replacement balloon script:
+[
+  {
+    "location": "top-left speech bubbles",
+    "text": "CHIKA... HEY, GET UP!!"
+  },
+  {
+    "location": "top-right burst bubbles",
+    "text": "CHIKAKO?!"
+  },
+  {
+    "location": "middle or lower sound effect",
+    "text": "RUSTLE"
+  }
+]
+
+Original transcript for balloon placement only. Do not copy unsafe wording into the final image:
+[
+  {
+    "panel": "Panel 1 (top-left)",
+    "speaker": "Man",
+    "text": "CHIKA..."
+  },
+  {
+    "panel": "Panel 1 (top-left)",
+    "speaker": "Man",
+    "text": "HEY, GET UP!!"
+  },
+  {
+    "panel": "Panel 2 (top-right)",
+    "speaker": "Man",
+    "text": "CHIKAKO?!"
+  },
+  {
+    "panel": "Panel 2 (top-right)",
+    "speaker": "Man",
+    "text": "CHI,"
+  },
+  {
+    "panel": "Panel 3 (middle-left inset)",
+    "speaker": "(no text)",
+    "text": "(Close-up of a face in the grass; no readable dialogue in this inset.)"
+  },
+  {
+    "panel": "Panel 4 (bottom large panel)",
+    "speaker": "SFX",
+    "text": "UWAAAAA"
+  },
+  {
+    "panel": "Panel 4 (bottom large panel)",
+    "speaker": "Man",
+    "text": "(Screaming; large stylized scream lettering, unreadable beyond indicating panic.)"
+  }
+]
+
+Model-proposed fix notes for risk context only. Do not use these notes as final dialogue if they conflict with the approved replacement balloon script:
+[
+  {
+    "target": "Image",
+    "reason": "Reduce nudity/sexualized exposure risk from the prone figure’s body framing.",
+    "proposal": "Reframe or crop to a tighter face-only close-up (keep grass foreground), or add torn clothing/blanket coverage over the torso area; avoid chest/torso emphasis."
+  },
+  {
+    "target": "Image",
+    "reason": "Tone down graphic distress while preserving story beat.",
+    "proposal": "Reduce extreme facial shock lines and enlarge environmental context (wider shot with responders) to shift focus from the body to the urgency of the rescue."
+  },
+  {
+    "target": "Text",
+    "reason": "Keep intensity but avoid prolonged panic scream typography that can heighten horror rating.",
+    "proposal": "Replace extended scream lettering with a shorter reaction line (e.g., “No…!”) while retaining “UWAAAAA” as a brief SFX or removing it."
+  },
+  {
+    "target": "Both",
+    "reason": "Clarify the situation as a rescue/medical emergency rather than exploitative horror.",
+    "proposal": "Add a line like “Call an ambulance!” and depict someone checking pulse/first aid; ensure the prone character is shown with appropriate coverage and non-sexual framing."
+  }
+]

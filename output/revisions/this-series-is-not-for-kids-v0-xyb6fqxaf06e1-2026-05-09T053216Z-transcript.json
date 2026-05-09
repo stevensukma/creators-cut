@@ -1,0 +1,69 @@
+{
+  "source": "User-provided comic page image (single page with multiple panels)",
+  "rating": "Mature (violent/medical emergency, implied death, distress)",
+  "transcript": [
+    {
+      "panel": "Panel 1 (top-left)",
+      "speaker": "Man",
+      "text": "Hey, get up!!"
+    },
+    {
+      "panel": "Panel 1 (top-left)",
+      "speaker": "Man",
+      "text": "Chika..."
+    },
+    {
+      "panel": "Panel 2 (top-right)",
+      "speaker": "Man",
+      "text": "Chikako?!"
+    },
+    {
+      "panel": "Panel 2 (top-right)",
+      "speaker": "Man",
+      "text": "Chi,"
+    },
+    {
+      "panel": "Panel 3 (middle narrow strip)",
+      "speaker": "(no dialogue)",
+      "text": "(Close-up of the girl’s face; no readable dialogue text.)"
+    },
+    {
+      "panel": "Panel 4 (bottom large)",
+      "speaker": "SFX (caption)",
+      "text": "SFX: UWAAAAA"
+    },
+    {
+      "panel": "Panel 4 (bottom large)",
+      "speaker": "Man",
+      "text": "(large scream lettering; appears as repeated “Aaa/aa” style cry in Japanese sound effects)"
+    }
+  ],
+  "visualRisks": [
+    "Depicts a distressed/unresponsive young female lying in grass; possible injury or death implied.",
+    "Strong emotional distress/terror: man screaming, panic.",
+    "Potentially sensitive depiction of a minor/young-looking character in a vulnerable position (non-sexual, but vulnerability content).",
+    "High-contrast horror tone; crowd in background witnessing incident; may be perceived as aftermath of violence."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Image",
+      "reason": "Reduce intensity of implied death/graphic vulnerability while keeping narrative clarity.",
+      "proposal": "Reframe/zoom out and soften the close-up of the girl’s face (less emphasis on eyes/blank stare), show her breathing or subtle movement to signal medical emergency rather than death."
+    },
+    {
+      "target": "Image",
+      "reason": "Lower horror/terror impact for safer adaptation.",
+      "proposal": "Tone down scream typography dominance and extreme facial expression (less wide-open mouth/terror lines), adjust lighting/contrast to be less menacing."
+    },
+    {
+      "target": "Text",
+      "reason": "Avoid repeated panic scream that escalates intensity; keep urgency without horror emphasis.",
+      "proposal": "Replace large scream SFX with a smaller, neutral urgency cue (e.g., “Help!” / “Someone call an ambulance!”) while retaining the man’s concern."
+    },
+    {
+      "target": "Both",
+      "reason": "Mitigate “unresponsive young person in grass” vulnerability cue; make context clearly rescue/aid.",
+      "proposal": "Add clear bystander action (someone calling, kneeling with first-aid posture) and a text cue indicating emergency response (e.g., “Call for help—she’s unconscious!”)."
+    }
+  ]
+}

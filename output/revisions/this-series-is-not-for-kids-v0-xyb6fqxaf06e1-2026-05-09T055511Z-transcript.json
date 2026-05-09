@@ -1,0 +1,69 @@
+{
+  "source": "User-provided comic page image (single page with multiple panels)",
+  "rating": "Mature (injury/possible death imagery; distress)",
+  "transcript": [
+    {
+      "panel": "Panel 1 (upper-left)",
+      "speaker": "Man",
+      "text": "CHIKA..."
+    },
+    {
+      "panel": "Panel 1 (upper-left)",
+      "speaker": "Man",
+      "text": "HEY, GET UP!!"
+    },
+    {
+      "panel": "Panel 2 (upper-right)",
+      "speaker": "Man",
+      "text": "CHIKAKO?!"
+    },
+    {
+      "panel": "Panel 2 (upper-right)",
+      "speaker": "Man",
+      "text": "CHI,"
+    },
+    {
+      "panel": "Panel 3 (middle-left inset close-up)",
+      "speaker": "(no dialogue)",
+      "text": "(Close-up of face; no readable text)"
+    },
+    {
+      "panel": "Panel 4 (large bottom panel)",
+      "speaker": "SFX",
+      "text": "UWAAAAA"
+    },
+    {
+      "panel": "Panel 4 (large bottom panel)",
+      "speaker": "Man",
+      "text": "(Screaming; large stylized scream text appears in art)"
+    }
+  ],
+  "visualRisks": [
+    "Depiction of a person lying motionless in grass with a distressed expression; could imply severe injury or death.",
+    "Intense fear/panic: screaming, wide eyes, dramatic impact shapes and large sound effects.",
+    "Potentially graphic-adjacent presentation (close-up of face, prone body), though no explicit gore is visible.",
+    "Crowd/observers in background heighten a traumatic/disaster context."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Image",
+      "reason": "Reduce implied death/severe injury and traumatic intensity while keeping narrative beat (finding someone collapsed).",
+      "proposal": "Reframe/adjust the prone character to show clear signs of life (visible breathing, slight movement, or eyes blinking), and avoid the most distressing close-up angle. Keep them partially obscured by grass without emphasizing lifelessness."
+    },
+    {
+      "target": "Image",
+      "reason": "Lower panic/terror tone driven by extreme facial expressions and oversized scream lettering.",
+      "proposal": "Dial back the screaming expression and reduce the size/harshness of the stylized scream SFX in the art; use calmer body language (kneeling to check pulse, calling for help)."
+    },
+    {
+      "target": "Text",
+      "reason": "Avoid wording that suggests death/helplessness; keep urgency but make it safer/medical-response oriented.",
+      "proposal": "Replace/augment \"HEY, GET UP!!\" with \"Chika—can you hear me?\" and add a line like \"Someone call an ambulance!\" to shift from panic to aid."
+    },
+    {
+      "target": "Both",
+      "reason": "Mitigate mature/trauma impact while preserving plot (someone collapses; others react).",
+      "proposal": "Add a small caption or dialogue indicating \"She fainted\" / \"She’s breathing\" and visually include a helper checking for responsiveness (hand near shoulder, listening for breath) rather than cradling in a way that reads as a death scene."
+    }
+  ]
+}

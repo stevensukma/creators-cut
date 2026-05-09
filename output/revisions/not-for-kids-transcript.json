@@ -1,0 +1,79 @@
+{
+  "source": "Single black-and-white manga/comic page provided by user",
+  "rating": "PG-13 (depicts/mentions domestic murder, arson, implied violence; no explicit gore shown)",
+  "transcript": [
+    {
+      "panel": "1",
+      "speaker": "Narration (text bubble)",
+      "text": "HE SUDDENLY LOCKED HIMSELF AND HIS FAMILY INSIDE THEIR HOUSE, LIT A FIRE..."
+    },
+    {
+      "panel": "1",
+      "speaker": "Narration (text bubble)",
+      "text": "HE WAS A FAMOUS PIANIST BORN ON THE ISLAND, YOU SEE, AND AFTER HE HELD A PUBLIC CONCERT AT THE COMMUNITY CENTER"
+    },
+    {
+      "panel": "1",
+      "speaker": "Narration (text bubble)",
+      "text": "YES... IT WAS A FULL MOON NIGHT 12 YEARS AGO..."
+    },
+    {
+      "panel": "2",
+      "speaker": "Narration (text bubble)",
+      "text": "THEN PLAYED THE SAME SONG OVER AND OVER AS IF POSSESSED, AS HIS HOUSE BURNED AROUND HIM..."
+    },
+    {
+      "panel": "2",
+      "speaker": "Narration (text bubble)",
+      "text": "HE HAD STABBED HIS WIFE AND DAUGHTER TO DEATH,"
+    },
+    {
+      "panel": "2",
+      "speaker": "Narration (text bubble)",
+      "text": "AND ACCORDING TO THE PEOPLE WHO WENT TO SAVE THEM,"
+    },
+    {
+      "panel": "3",
+      "speaker": "Character (small reaction text)",
+      "text": "GIKU"
+    },
+    {
+      "panel": "4",
+      "speaker": "Character (text bubble)",
+      "text": "BEETHOVEN'S \"MOONLIGHT SONATA\"..."
+    },
+    {
+      "panel": "5",
+      "speaker": "Silent/unspecified (ellipsis bubble)",
+      "text": "..."
+    }
+  ],
+  "visualRisks": [
+    "Depiction of violence and domestic homicide in dialogue (stabbing wife and daughter).",
+    "Arson/fire imagery (house burning; flames and smoke).",
+    "Implied bodies/aftermath visible through a window (suggestive silhouettes/shapes).",
+    "Fear/shock reactions (sweat, wide eyes) intensify distressing tone."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Text",
+      "reason": "Direct mention of stabbing family members is graphic/violent and involves domestic murder.",
+      "proposal": "Replace with less explicit phrasing, e.g., \"He was found responsible for his family’s deaths\" or \"He attacked his family,\" avoiding method and \"to death.\""
+    },
+    {
+      "target": "Image",
+      "reason": "Fire and implied bodies/aftermath may be disturbing.",
+      "proposal": "Reduce detail of flames/aftermath: crop or reframe to focus on characters’ faces and the moon/piano motif; obscure the window scene with smoke/contrast or a solid panel tone."
+    },
+    {
+      "target": "Both",
+      "reason": "Overall scene centers on sensational violence; can be adapted to emphasize mystery/investigation tone.",
+      "proposal": "Shift emphasis to the eerie music and timeline: keep \"full moon night\" and \"Moonlight Sonata\" while turning the incident into an \"unexplained house fire\" tied to a \"tragedy\" without showing or describing specific lethal acts."
+    },
+    {
+      "target": "Text",
+      "reason": "\"as if possessed\" introduces supernatural framing that may heighten horror tone (not unsafe, but increases intensity).",
+      "proposal": "Optional softening: change to \"as if in a trance\" or \"in a daze\" to keep mood while reducing horror implications."
+    }
+  ]
+}

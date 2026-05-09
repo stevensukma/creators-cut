@@ -1,0 +1,70 @@
+{
+  "source": "User-provided comic page image (single page, multiple panels)",
+  "rating": "Mature (non-graphic violence/injury; distress; partial nudity)",
+  "transcript": [
+    {
+      "panel": "Panel 1 (top-left)",
+      "speaker": "Man (kneeling)",
+      "text": "CHIKA…"
+    },
+    {
+      "panel": "Panel 1 (top-left)",
+      "speaker": "Man (kneeling)",
+      "text": "HEY, GET UP!!"
+    },
+    {
+      "panel": "Panel 2 (top-right)",
+      "speaker": "Man (standing, shouting)",
+      "text": "CHIKAKO?!"
+    },
+    {
+      "panel": "Panel 2 (top-right)",
+      "speaker": "Man (standing, shouting)",
+      "text": "CHI,"
+    },
+    {
+      "panel": "Panel 3 (middle-left, small inset close-up)",
+      "speaker": "(No dialogue)",
+      "text": "(Close-up of prone person’s face; no readable text)"
+    },
+    {
+      "panel": "Panel 4 (bottom, large)",
+      "speaker": "SFX",
+      "text": "UWAAAAA"
+    },
+    {
+      "panel": "Panel 4 (bottom, large)",
+      "speaker": "Man (shouting)",
+      "text": "(Japanese scream lettering present; multiple “Aaa” style cries)"
+    }
+  ],
+  "visualRisks": [
+    "Depiction of a person collapsed/unresponsive in grass; implied injury or death (non-graphic).",
+    "Intense distress/panic (screaming, shock).",
+    "Partial nudity: prone character’s clothing is torn/open around the chest, exposing breast/nipple.",
+    "Potentially sexualized framing due to exposed chest, even if context is injury/distress.",
+    "Crowd in background witnessing the scene, heightening panic tone."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Image",
+      "reason": "Reduce sexual/nudity content (exposed breast/nipple) while keeping narrative of emergency/discovery.",
+      "proposal": "Redraw/adjust the prone character’s clothing to remain intact or add a blanket/jacket draped over the torso; crop/angle grass/foreground to cover the chest area."
+    },
+    {
+      "target": "Image",
+      "reason": "Soften injury/death implication while preserving urgency.",
+      "proposal": "Add clearer signs of life (subtle breathing motion lines, faint cough), reduce pallor/blank stare; avoid deathlike facial shading."
+    },
+    {
+      "target": "Text",
+      "reason": "Lower intensity without removing stakes; keep readable and non-harassing.",
+      "proposal": "Replace repeated scream lettering with a single exclamation or a shorter cry (e.g., “No—!” / “Help!”) and keep “Chika… Hey, get up!!” as urgent but not escalating into prolonged panic."
+    },
+    {
+      "target": "Both",
+      "reason": "Maintain tone but make the scene safer for broader audiences (violence/distress + nudity combined).",
+      "proposal": "Re-stage the bottom panel so the rescuer is shown calling for help/performing a safer check (e.g., checking pulse/phone in hand) while the body is partially obscured; update SFX accordingly (e.g., “Gasp—” / “Rustle”)."
+    }
+  ]
+}

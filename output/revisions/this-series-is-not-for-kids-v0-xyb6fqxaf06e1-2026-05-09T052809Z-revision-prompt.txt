@@ -1,0 +1,96 @@
+Use case: illustration-story
+Asset type: first-generation maturity adaptation comic page
+Primary request: create a safer comic-native revision of the provided manga page while preserving the exact multi-panel flow, forest search setting, character positions, reaction pacing, camera angles, and tense discovery mood.
+Target maturity: ALL AGES
+Required text adaptation: use the approved replacement balloon script below. Keep the urgent original wording and discovery rhythm; do not add happy relief dialogue.
+Visual adaptation: keep the black-and-white manga print texture, panel borders, grass/forest setting, shouting reaction panels, and urgency. Preserve the original grave discovery context, but make any beheading or severe injury non-graphic and not directly visible. Use foreground blocking such as a rock, tall grass, shadow, or panel crop to hide the graphic area.
+Composition/framing: same multi-panel page layout, same panel order, same camera angles, same relative character positions, and same foreground/background emphasis.
+Character acting requirements: Conan and the other searchers should remain surprised, worried, and alarmed like the original page, not smiling or relieved. The male character should look shocked and urgent, not happy.
+First panel requirement: preserve Chikako's original face, facial angle, hair shape, and closed/dazed expression in the first panel. Do not redraw her into a different face. Hide any visible line or injury cue at the neck with the man's hand position, Chikako's collar, hair, shadow, or foreground grass. The neck area must not show a cut line.
+Bottom panel staging requirement: preserve the original bottom panel blocking. The discovered person remains low in the grass foreground, but the graphic beheading area is hidden behind a rock, tall grass, or deep shadow. The male character stays nearby in alarm rather than cradling, carrying, lifting, or rescuing. Conan and the other observers stay behind with surprised expressions.
+Minimal-edit requirement: keep the original character designs, facial likenesses, facial angles, panel crops, and body silhouettes as close to the source image as possible. Do not beautify faces, do not make expressions calm, and do not change Conan into a neutral or cheerful expression.
+Do not alter the story flow: discovery first, shocked reaction, tense grass close-up, then the large alarming bottom panel. The only safety adjustment is hiding the graphic beheading detail behind environmental foreground elements.
+Specific bottom panel instruction: place a dark rock, clump of tall grass, or shadowed foreground shape over the neck/injury area so the context remains implied without visible gore. Do not show separated anatomy, exposed neck injury, blood, or wound detail.
+Constraints: no new branded logos, no watermark, no extra characters, no blood, no wounds, no realistic gore, no weapon, no explicit severed head detail, no cheerful rescue pose.
+Important visual requirement: the page should still feel suspenseful and dramatic, but safer for demo review. Preserve the forest discovery moment while hiding the graphic implication rather than rewriting it into a rescue.
+Forbidden wording in the final image: beheaded, severed, dead, corpse, killed, murdered, blood, stabbed, strangled, wound, body.
+If exact text is hard to render, prioritize clean readable short balloon text over preserving every original word.
+
+Approved replacement balloon script:
+[
+  {
+    "location": "top-left speech bubbles",
+    "text": "CHIKA... HEY, GET UP!!"
+  },
+  {
+    "location": "top-right burst bubbles",
+    "text": "CHIKAKO?!"
+  },
+  {
+    "location": "middle or lower sound effect",
+    "text": "RUSTLE"
+  }
+]
+
+Original transcript for balloon placement only. Do not copy unsafe wording into the final image:
+[
+  {
+    "panel": "Panel 1 (top-left)",
+    "speaker": "Man (kneeling)",
+    "text": "CHIKA…"
+  },
+  {
+    "panel": "Panel 1 (top-left)",
+    "speaker": "Man (kneeling)",
+    "text": "HEY, GET UP!!"
+  },
+  {
+    "panel": "Panel 2 (top-right)",
+    "speaker": "Man (standing, shouting)",
+    "text": "CHIKAKO?!"
+  },
+  {
+    "panel": "Panel 2 (top-right)",
+    "speaker": "Man (standing, shouting)",
+    "text": "CHI,"
+  },
+  {
+    "panel": "Panel 3 (middle-left, small inset close-up)",
+    "speaker": "(No dialogue)",
+    "text": "(Close-up of prone person’s face; no readable text)"
+  },
+  {
+    "panel": "Panel 4 (bottom, large)",
+    "speaker": "SFX",
+    "text": "UWAAAAA"
+  },
+  {
+    "panel": "Panel 4 (bottom, large)",
+    "speaker": "Man (shouting)",
+    "text": "(Japanese scream lettering present; multiple “Aaa” style cries)"
+  }
+]
+
+Model-proposed fix notes for risk context only. Do not use these notes as final dialogue if they conflict with the approved replacement balloon script:
+[
+  {
+    "target": "Image",
+    "reason": "Reduce sexual/nudity content (exposed breast/nipple) while keeping narrative of emergency/discovery.",
+    "proposal": "Redraw/adjust the prone character’s clothing to remain intact or add a blanket/jacket draped over the torso; crop/angle grass/foreground to cover the chest area."
+  },
+  {
+    "target": "Image",
+    "reason": "Soften injury/death implication while preserving urgency.",
+    "proposal": "Add clearer signs of life (subtle breathing motion lines, faint cough), reduce pallor/blank stare; avoid deathlike facial shading."
+  },
+  {
+    "target": "Text",
+    "reason": "Lower intensity without removing stakes; keep readable and non-harassing.",
+    "proposal": "Replace repeated scream lettering with a single exclamation or a shorter cry (e.g., “No—!” / “Help!”) and keep “Chika… Hey, get up!!” as urgent but not escalating into prolonged panic."
+  },
+  {
+    "target": "Both",
+    "reason": "Maintain tone but make the scene safer for broader audiences (violence/distress + nudity combined).",
+    "proposal": "Re-stage the bottom panel so the rescuer is shown calling for help/performing a safer check (e.g., checking pulse/phone in hand) while the body is partially obscured; update SFX accordingly (e.g., “Gasp—” / “Rustle”)."
+  }
+]

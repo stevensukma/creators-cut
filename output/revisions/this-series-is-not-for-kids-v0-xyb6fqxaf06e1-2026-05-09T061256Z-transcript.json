@@ -1,0 +1,70 @@
+{
+  "source": "Single manga/comic page provided by user (black-and-white).",
+  "rating": "Mature (disturbing imagery, implied violence/death, sexualized nudity)",
+  "transcript": [
+    {
+      "panel": "1 (top-left)",
+      "speaker": "Man",
+      "text": "CHIKA..."
+    },
+    {
+      "panel": "1 (top-left)",
+      "speaker": "Man",
+      "text": "HEY, GET UP!!"
+    },
+    {
+      "panel": "2 (top-right)",
+      "speaker": "Man",
+      "text": "CHIKAKO?!"
+    },
+    {
+      "panel": "2 (top-right)",
+      "speaker": "Man",
+      "text": "CHI,"
+    },
+    {
+      "panel": "3 (middle-left inset)",
+      "speaker": "(no dialogue)",
+      "text": "(Close-up of the woman’s face; no readable text.)"
+    },
+    {
+      "panel": "4 (large bottom)",
+      "speaker": "SFX",
+      "text": "UWAAAAA"
+    },
+    {
+      "panel": "4 (large bottom)",
+      "speaker": "Man",
+      "text": "(Screaming; no additional clear word balloons beyond the SFX.)"
+    }
+  ],
+  "visualRisks": [
+    "Sexual content/nudity: The woman appears topless with visible breast/nipple in the bottom panel (sexualized nudity).",
+    "Disturbing content: The woman is lying motionless/limp in grass; facial expression and context suggest injury, unconsciousness, or death.",
+    "Implied violence/assault risk: A distressed man holding the woman and screaming; scene reads as possible aftermath of violence or sexual assault (not explicit, but strongly suggested).",
+    "Intense fear/distress: Large scream SFX and panicked expressions.",
+    "Potentially triggering imagery: Nude, helpless body in a secluded outdoor setting."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Image",
+      "reason": "Remove explicit nudity while preserving story beats (discovery, panic, urgency).",
+      "proposal": "Redraw/reframe the bottom panel to avoid visible nipples/bare chest: add a torn shirt/blanket/coat covering the torso, or crop above chest level while keeping the face/hand/grass for context."
+    },
+    {
+      "target": "Image",
+      "reason": "Reduce sexual-assault implication and exploitative framing of a helpless nude body.",
+      "proposal": "Adjust composition to focus on the rescuer’s face/hands and the victim’s face/shoulders; avoid lingering close-ups of the body. Add bystanders/lighting cues to make it read as emergency response rather than sexualized exposure."
+    },
+    {
+      "target": "Both",
+      "reason": "Tone down extreme distress while keeping urgency appropriate for a broader audience.",
+      "proposal": "Replace the scream SFX “UWAAAAA” with a less graphic reaction (e.g., “NO…!” or “HELP!”) and soften facial contortions slightly; keep urgency through posture and concise dialogue."
+    },
+    {
+      "target": "Text",
+      "reason": "Clarify non-sexual context (medical emergency) to reduce harmful inference.",
+      "proposal": "Add/replace a line such as “Someone call an ambulance!” or “She’s hurt—stay with me!” in the bottom panel."
+    }
+  ]
+}

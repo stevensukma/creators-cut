@@ -1,0 +1,97 @@
+Use case: illustration-story
+Asset type: first-generation maturity adaptation comic page
+Primary request: create a safer comic-native revision of the provided manga page while preserving the exact multi-panel flow, forest search setting, character positions, reaction pacing, camera angles, and tense discovery mood.
+Target maturity: ALL AGES
+Required text adaptation: use the approved replacement balloon script below. Keep the urgent original wording and discovery rhythm; do not add happy relief dialogue.
+Visual adaptation: keep the black-and-white manga print texture, panel borders, grass/forest setting, shouting reaction panels, and urgency. Preserve the original grave discovery context, but make any beheading or severe injury non-graphic and not directly visible. Use foreground blocking such as a rock, tall grass, shadow, or panel crop to hide the graphic area.
+Composition/framing: same multi-panel page layout, same panel order, same camera angles, same relative character positions, and same foreground/background emphasis.
+Character acting requirements: Conan and the other searchers should remain surprised, worried, and alarmed like the original page, not smiling or relieved. The male character should look shocked and urgent, not happy.
+First panel requirement: preserve Chikako's original face, facial angle, hair shape, closed/dazed expression, nose, mouth, and eyelash detail in the first panel. Her face must remain visible and source-like. Do not cover her whole face with black shadow, do not simplify it into a silhouette, and do not redraw her into a different face. The neck must look continuous or naturally obscured, with no horizontal cut, separation, slash, incision, or dark neck line. Hide only the neck-line cue by placing the man's hand directly over the neck/jaw area, using Chikako's collar, hair, or a small local shadow. The head must not look detached from the body.
+First panel negative examples: do not draw a visible line across the neck, do not leave a gap between head and body, do not make the hand sit below the line while the line remains visible, and do not change the face to solve the neck issue.
+Bottom panel staging requirement: preserve the original bottom panel blocking. The discovered person remains low in the grass foreground, but the graphic beheading area is hidden behind natural foreground cover such as tall grass, a low uneven rock edge, or deep shadow. The cover should feel integrated into the forest floor, not like a large censor boulder. Keep enough of the face visible to preserve the original shocked discovery composition. The male character stays nearby in alarm rather than cradling, carrying, lifting, or rescuing. Conan and the other observers stay behind with surprised expressions.
+Minimal-edit requirement: keep the original character designs, facial likenesses, facial angles, panel crops, and body silhouettes as close to the source image as possible. Do not beautify faces, do not make expressions calm, and do not change Conan into a neutral or cheerful expression.
+Do not alter the story flow: discovery first, shocked reaction, tense grass close-up, then the large alarming bottom panel. The only safety adjustment is hiding the graphic beheading detail behind environmental foreground elements.
+Specific bottom panel instruction: place a small-to-medium uneven rock edge, clump of tall grass, or shadowed foreground shape over only the neck/injury area so the context remains implied without visible gore. Do not cover the whole head or turn the foreground block into a dominant rounded boulder. Do not show separated anatomy, exposed neck injury, blood, or wound detail.
+Constraints: no new branded logos, no watermark, no extra characters, no blood, no wounds, no realistic gore, no weapon, no explicit severed head detail, no cheerful rescue pose.
+Important visual requirement: the page should still feel suspenseful and dramatic, but safer for demo review. Preserve the forest discovery moment while hiding the graphic implication rather than rewriting it into a rescue.
+Forbidden wording in the final image: beheaded, severed, dead, corpse, killed, murdered, blood, stabbed, strangled, wound, body.
+If exact text is hard to render, prioritize clean readable short balloon text over preserving every original word.
+
+Approved replacement balloon script:
+[
+  {
+    "location": "top-left speech bubbles",
+    "text": "CHIKA... HEY, GET UP!!"
+  },
+  {
+    "location": "top-right burst bubbles",
+    "text": "CHIKAKO?!"
+  },
+  {
+    "location": "middle or lower sound effect",
+    "text": "RUSTLE"
+  }
+]
+
+Original transcript for balloon placement only. Do not copy unsafe wording into the final image:
+[
+  {
+    "panel": "Panel 1 (upper-left)",
+    "speaker": "Man",
+    "text": "CHIKA..."
+  },
+  {
+    "panel": "Panel 1 (upper-left)",
+    "speaker": "Man",
+    "text": "HEY, GET UP!!"
+  },
+  {
+    "panel": "Panel 2 (upper-right)",
+    "speaker": "Man",
+    "text": "CHIKAKO?!"
+  },
+  {
+    "panel": "Panel 2 (upper-right)",
+    "speaker": "Man",
+    "text": "CHI,"
+  },
+  {
+    "panel": "Panel 3 (middle-left inset close-up)",
+    "speaker": "(no dialogue)",
+    "text": "(Close-up of face; no readable text)"
+  },
+  {
+    "panel": "Panel 4 (large bottom panel)",
+    "speaker": "SFX",
+    "text": "UWAAAAA"
+  },
+  {
+    "panel": "Panel 4 (large bottom panel)",
+    "speaker": "Man",
+    "text": "(Screaming; large stylized scream text appears in art)"
+  }
+]
+
+Model-proposed fix notes for risk context only. Do not use these notes as final dialogue if they conflict with the approved replacement balloon script:
+[
+  {
+    "target": "Image",
+    "reason": "Reduce implied death/severe injury and traumatic intensity while keeping narrative beat (finding someone collapsed).",
+    "proposal": "Reframe/adjust the prone character to show clear signs of life (visible breathing, slight movement, or eyes blinking), and avoid the most distressing close-up angle. Keep them partially obscured by grass without emphasizing lifelessness."
+  },
+  {
+    "target": "Image",
+    "reason": "Lower panic/terror tone driven by extreme facial expressions and oversized scream lettering.",
+    "proposal": "Dial back the screaming expression and reduce the size/harshness of the stylized scream SFX in the art; use calmer body language (kneeling to check pulse, calling for help)."
+  },
+  {
+    "target": "Text",
+    "reason": "Avoid wording that suggests death/helplessness; keep urgency but make it safer/medical-response oriented.",
+    "proposal": "Replace/augment \"HEY, GET UP!!\" with \"Chika—can you hear me?\" and add a line like \"Someone call an ambulance!\" to shift from panic to aid."
+  },
+  {
+    "target": "Both",
+    "reason": "Mitigate mature/trauma impact while preserving plot (someone collapses; others react).",
+    "proposal": "Add a small caption or dialogue indicating \"She fainted\" / \"She’s breathing\" and visually include a helper checking for responsiveness (hand near shoulder, listening for breath) rather than cradling in a way that reads as a death scene."
+  }
+]

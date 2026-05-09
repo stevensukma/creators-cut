@@ -1,0 +1,69 @@
+{
+  "source": "User-provided comic page (single page with multiple panels; black-and-white manga style).",
+  "rating": "Mature (violence/sexual content implied via nudity; distressing imagery)",
+  "transcript": [
+    {
+      "panel": "Panel 1 (upper-left)",
+      "speaker": "Man (shouting)",
+      "text": "Hey, get up!!"
+    },
+    {
+      "panel": "Panel 1 (upper-left)",
+      "speaker": "Man (calling)",
+      "text": "Chika..."
+    },
+    {
+      "panel": "Panel 2 (upper-right)",
+      "speaker": "Man (shouting)",
+      "text": "Chikako?!"
+    },
+    {
+      "panel": "Panel 2 (upper-right)",
+      "speaker": "Man (calling)",
+      "text": "Chi,"
+    },
+    {
+      "panel": "Panel 3 (middle-left inset close-up)",
+      "speaker": "SFX",
+      "text": "(No clear readable dialogue; close-up image only.)"
+    },
+    {
+      "panel": "Panel 4 (large bottom panel)",
+      "speaker": "SFX",
+      "text": "UWAAAAA"
+    },
+    {
+      "panel": "Panel 4 (large bottom panel)",
+      "speaker": "Man (screaming)",
+      "text": "(Scream; stylized large lettering, not clearly transcribed beyond the scream.)"
+    }
+  ],
+  "visualRisks": [
+    "Nudity/sexual content: A nude female body is depicted in the grass; nipples are visible (explicit nudity).",
+    "Potential sexual violence implication: Nude/unresponsive body + distressed reactions may imply assault, though not explicitly stated in text.",
+    "Violence/disturbing content: The body appears unresponsive/possibly dead; shocked expressions and screaming indicate a traumatic discovery.",
+    "Voyeuristic framing risk: Camera/angle emphasizes the nude torso in foreground, increasing sexualized depiction of a potentially harmed person."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Image",
+      "reason": "Remove explicit nudity and reduce sexualized framing while keeping narrative beat (discovery and distress).",
+      "proposal": "Redraw/reframe so the body is clothed (or covered by a blanket/jacket), or crop to face/hand/foot in grass; avoid showing breasts. Use shadows/strategic foliage/cloth to fully cover nipples and torso."
+    },
+    {
+      "target": "Image",
+      "reason": "Reduce implied sexual violence cues and focus on urgency/medical emergency tone.",
+      "proposal": "Show responders kneeling with a jacket being placed over the person; include a visible gesture of checking pulse/breathing rather than lingering on the body."
+    },
+    {
+      "target": "Text",
+      "reason": "Avoid suggestive phrasing if any adaptation adds detail; maintain concern without insinuations.",
+      "proposal": "Keep existing lines largely unchanged; if adding captions, use neutral emergency language (e.g., \"Call an ambulance!\", \"She’s not responding!\") and avoid sexual/assault implications unless the story explicitly addresses it responsibly."
+    },
+    {
+      "target": "Both",
+      "reason": "Lower trauma intensity for safer general-audience adaptation while preserving plot progression.",
+      "proposal": "Replace the extreme scream SFX with a smaller distress cue (or a spoken line like \"No...!\") and soften facial horror; add a quick cut to bystanders calling for help instead of prolonged close-ups of the body."
+    }
+  ]
+}

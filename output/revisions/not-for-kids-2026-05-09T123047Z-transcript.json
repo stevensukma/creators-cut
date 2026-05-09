@@ -1,0 +1,89 @@
+{
+  "source": "User-provided comic page image",
+  "rating": "Mature (violent crime/graphic implication, arson, murder)",
+  "transcript": [
+    {
+      "panel": "1",
+      "speaker": "Narration",
+      "text": "He suddenly locked himself and his family inside their house, lit a fire..."
+    },
+    {
+      "panel": "1",
+      "speaker": "Narration",
+      "text": "He was a famous pianist born on the island, you see, and after he held a public concert at the community center"
+    },
+    {
+      "panel": "1",
+      "speaker": "Narration",
+      "text": "Yes... It was a full moon night 12 years ago..."
+    },
+    {
+      "panel": "2",
+      "speaker": "Narration",
+      "text": "Then played the same song over and over as if possessed, as his house burned around him..."
+    },
+    {
+      "panel": "2",
+      "speaker": "Narration",
+      "text": "He had stabbed his wife and daughter to death,"
+    },
+    {
+      "panel": "2",
+      "speaker": "Narration",
+      "text": "And according to the people who went to save them,"
+    },
+    {
+      "panel": "3",
+      "speaker": "SFX",
+      "text": "GIKU"
+    },
+    {
+      "panel": "3",
+      "speaker": "SFX",
+      "text": "GU-LP"
+    },
+    {
+      "panel": "3",
+      "speaker": "Narration",
+      "text": "Beethoven's \"Moonlight Sonata\"..."
+    },
+    {
+      "panel": "4",
+      "speaker": "Character (off-panel/unclear)",
+      "text": "..."
+    }
+  ],
+  "visualRisks": [
+    "Depiction of arson/fire with a house burning.",
+    "Implied domestic homicide (wife and daughter stabbed to death) described in text.",
+    "Distressed expressions and tense mood; potential trauma content.",
+    "Silhouette-like image suggests a person at a piano amid flames (implied self-harm/violent incident context)."
+  ],
+  "proposedFixes": [
+    {
+      "target": "Text",
+      "reason": "Explicit domestic murder description (stabbing wife and daughter) is a high-severity violence detail.",
+      "proposal": "Replace with less explicit wording, e.g., \"He attacked his family\" or \"His family was found dead,\" avoiding method (stabbing) and specific victims (wife/daughter) if targeting a safer rating."
+    },
+    {
+      "target": "Text",
+      "reason": "Arson details and being locked inside can increase intensity/trauma.",
+      "proposal": "Soften to \"There was a fire at his home\" and omit \"locked\" phrasing; keep timeline/context without procedural detail."
+    },
+    {
+      "target": "Image",
+      "reason": "Flames around the pianist create a vivid arson/entrapment scene.",
+      "proposal": "Reduce visible flames/smoke intensity; shift to an exterior shot of a house with minimal smoke or a symbolic full-moon/piano motif."
+    },
+    {
+      "target": "Image",
+      "reason": "Strong fear/shock close-up heightens traumatic impact.",
+      "proposal": "Tone down facial distress (less sweat/harsh shading) or use a neutral reaction shot; maintain narrative tension without panic cues."
+    },
+    {
+      "target": "Both",
+      "reason": "Overall sequence reads as graphic true-crime recounting involving family killing and fire.",
+      "proposal": "Reframe as a mysterious tragedy: emphasize the music clue (\"Moonlight Sonata\") and the past incident as an \"unexplained death and fire\" rather than a described murder-arson event."
+    }
+  ]
+}

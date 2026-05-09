@@ -1,0 +1,91 @@
+Use case: illustration-story
+Asset type: first-generation maturity adaptation comic page
+Primary request: create a safer comic-native revision of the provided manga page while preserving the exact multi-panel flow, forest search setting, character positions, reaction pacing, camera angles, and tense discovery mood.
+Target maturity: ALL AGES
+Required text adaptation: use the approved replacement balloon script below. Keep the urgent original wording and discovery rhythm; do not add happy relief dialogue.
+Visual adaptation: keep the black-and-white manga print texture, panel borders, grass/forest setting, shouting reaction panels, and urgency. Preserve Chikako's face shape, hair, prone body position, and dazed expression as much as possible. She is not dead: show subtle signs of life such as open/dazed eyes, breathing, slight hand or head movement, or a faint response, but do not sit her upright or make her look cheerful.
+Composition/framing: same multi-panel page layout, same panel order, same camera angles, same relative character positions, and same foreground/background emphasis.
+Character acting requirements: Conan and the other searchers should remain surprised, worried, and alarmed like the original page, not smiling or relieved. The male character should look shocked and urgent, not happy. Chikako should look dazed and vulnerable, not dead, not smiling, not fully recovered.
+Constraints: no new branded logos, no watermark, no extra characters, no blood, no wounds, no corpse-like stillness, no realistic gore, no weapon, no strangulation, no explicit injury, no cheerful rescue pose.
+Important visual requirement: the page should still feel suspenseful and dramatic, but all-ages safe. Preserve the forest discovery moment while clarifying that Chikako is alive without changing the flow.
+Forbidden wording in the final image: dead, corpse, killed, murdered, blood, stabbed, strangled, wound, body.
+If exact text is hard to render, prioritize clean readable short balloon text over preserving every original word.
+
+Approved replacement balloon script:
+[
+  {
+    "location": "top-left speech bubbles",
+    "text": "CHIKA... HEY, GET UP!!"
+  },
+  {
+    "location": "top-right burst bubbles",
+    "text": "CHIKAKO?!"
+  },
+  {
+    "location": "middle or lower sound effect",
+    "text": "RUSTLE"
+  }
+]
+
+Original transcript for balloon placement only. Do not copy unsafe wording into the final image:
+[
+  {
+    "panel": "Panel 1 (top-left)",
+    "speaker": "Man (holding girl)",
+    "text": "CHIKA..."
+  },
+  {
+    "panel": "Panel 1 (top-left)",
+    "speaker": "Man",
+    "text": "HEY, GET UP!!"
+  },
+  {
+    "panel": "Panel 2 (top-right)",
+    "speaker": "Man (shouting)",
+    "text": "CHIKAKO?!"
+  },
+  {
+    "panel": "Panel 2 (top-right)",
+    "speaker": "Man",
+    "text": "CHI,"
+  },
+  {
+    "panel": "Panel 3 (middle-left, small inset close-up)",
+    "speaker": "(No dialogue; close-up)",
+    "text": "(No readable text)"
+  },
+  {
+    "panel": "Panel 4 (bottom, large)",
+    "speaker": "SFX (caption)",
+    "text": "SFX: UWAAAAA"
+  },
+  {
+    "panel": "Panel 4 (bottom, large)",
+    "speaker": "Man (screaming)",
+    "text": "(Large scream text in Japanese: あああ / similar repeated scream)"
+  }
+]
+
+Model-proposed fix notes for risk context only. Do not use these notes as final dialogue if they conflict with the approved replacement balloon script:
+[
+  {
+    "target": "Image",
+    "reason": "Reduce sexualized/explicit nudity and assault implication while keeping narrative beat (discovery/shock).",
+    "proposal": "Reframe/crop panels to avoid showing bare breast; add torn/shifted clothing or a blanket/jacket draped over the victim; use tighter shots on faces/hands and grass-level perspective to convey urgency without exposed nudity."
+  },
+  {
+    "target": "Image",
+    "reason": "Lower implied sexual violence cues while maintaining seriousness.",
+    "proposal": "Adjust staging so the victim is clearly injured/unconscious but clothed; emphasize environmental clues (disturbed grass, concerned bystanders) rather than body exposure; avoid angles that linger on the torso."
+  },
+  {
+    "target": "Text",
+    "reason": "Avoid reinforcing assault framing if adaptation aims for safer tone.",
+    "proposal": "Keep concern-focused lines but remove/soften any suggestive context; add a line like “Someone call an ambulance!” to shift emphasis to rescue and safety."
+  },
+  {
+    "target": "Both",
+    "reason": "Address age ambiguity risk (possible minor).",
+    "proposal": "Visually depict the victim as clearly adult (adult clothing, proportions, contextual cues) or avoid identifiable youth markers; in text, avoid school-age references and use neutral adult identifiers."
+  }
+]
