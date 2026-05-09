@@ -1,0 +1,11 @@
+{
+  "source": "assets/panels/not-for-kids-source-panel-bw.png",
+  "prompt": "output/revisions/not-for-kids-revision-prompt.txt",
+  "model": "openai/gpt-image-2/edit",
+  "imageSize": "auto",
+  "quality": "high",
+  "runId": "2026-05-09T080853Z",
+  "output": "output/revisions/not-for-kids-2026-05-09T080853Z-fal-regenerated-panel.png",
+  "cachedOutput": null,
+  "updateCache": false
+}

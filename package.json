@@ -1,7 +1,8 @@
 {
   "scripts": {
     "revision:first": "node scripts/generate-first-revision.mjs",
-    "revision:first:mock": "node scripts/generate-first-revision.mjs --mock"
+    "revision:first:mock": "node scripts/generate-first-revision.mjs --mock",
+    "revision:fal": "node scripts/regenerate-with-fal.mjs"
   },
   "dependencies": {}
 }

@@ -41,9 +41,17 @@ The package includes helper scripts:
 ```bash
 npm run revision:first
 npm run revision:first:mock
+npm run revision:fal
 ```
 
 Use the mock script when you want to exercise the revision flow without relying on external generation services.
+Use the FAL script when you want to regenerate a panel from an existing source image and revision prompt:
+
+```bash
+FAL_KEY="..." npm run revision:fal
+```
+
+The FAL script defaults to `assets/panels/not-for-kids-source-panel-bw.png`, `output/revisions/not-for-kids-revision-prompt.txt`, and FAL's `openai/gpt-image-2/edit` endpoint, then writes timestamped outputs under `output/revisions/`. Pass `-- --input <file-or-dir>`, `-- --prompt <prompt-file>`, `-- --model <fal-model-id>`, `-- --image-size <size>`, or `-- --quality <quality>` to override those defaults. Add `-- --update-cache true` only when you want to overwrite the stable cached FAL output.
 
 ## Notes
 
